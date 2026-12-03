@@ -1,0 +1,7 @@
+/.release/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.zip
+.DS_Store

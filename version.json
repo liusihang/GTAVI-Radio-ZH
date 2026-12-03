@@ -1,0 +1,16 @@
+{
+  "version": "2026-12-03-r3",
+  "language": "zh-Hans",
+  "bilingual": true,
+  "tracks": 5056,
+  "display_cues": 33397,
+  "archive": {
+    "name": "GTAVI-Radio-ZH-2026-12-03-r3.zip",
+    "bytes": 122345743,
+    "sha256": "9dd53043ede864be92b3fd1919cf6b88fd6c733f81830b30f5770a66e631231b"
+  },
+  "database": {
+    "path": "GameSub/library.sqlite",
+    "sha256": "05650d33ff8d13cd27b2c7b61df4d596cd90ce9e5a8878d086670e6fb67a070b"
+  }
+}
