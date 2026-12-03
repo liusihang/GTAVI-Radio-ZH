@@ -28,17 +28,4 @@
    - 独立版 GameSub：替换 `GameSub.cmd` 同级目录里的 `library.sqlite`
 3. 重新打开软件，把字幕模式改成「中文优先」或「双语」就行。
 
-## 校验文件（可选）
-
-如果担心下载损坏，可以在 PowerShell 里算一下 SHA-256，对照对应 Release 里的 `SHA256SUMS.txt`：
-
-```powershell
-Get-FileHash GTAVI-Radio-ZH-2026-12-03-r3.zip -Algorithm SHA256
-```
-
-解压出来的 `library.sqlite` 哈希值也写在 [`version.json`](version.json) 里。
-
-## 说明
-
-- 每次更新都会单发一个 Release，旧版本不会删，想回退随时可以去 [Releases](https://github.com/liusihang/GTAVI-Radio-ZH/releases) 找。
 - 玩的过程中如果发现错译、漏翻或者字幕慢半拍，欢迎直接提 Issue。
