@@ -40,7 +40,7 @@ Final Act 第 1 集的成片对轴，以及 Drunk Kings #404、#405、The Safe T
 
 ## 复现转换
 
-繁体专名对照保存在 [`data/zh-Hant-terms.json`](data/zh-Hant-terms.json)，每项带官方文本表及标签哈希出处。转换脚本为 [`tools/build_zh_hant.py`](tools/build_zh_hant.py)，依赖官方 Python 包 `opencc==1.4.2`：
+繁体专名对照保存在 [`data/zh-Hant-terms.json`](../data/zh-Hant-terms.json)，每项带官方文本表及标签哈希出处。转换脚本为 [`tools/build_zh_hant.py`](../tools/build_zh_hant.py)，依赖官方 Python 包 `opencc==1.4.2`：
 
 ```sh
 uv run --with opencc==1.4.2 python tools/build_zh_hant.py \
@@ -50,4 +50,3 @@ uv run --with opencc==1.4.2 python tools/build_zh_hant.py \
 ```
 
 脚本核对输入 r3 包的 SHA-256，逐条验证原文、字幕时间、音轨元数据及全部指纹，并生成新的数据库和 SRT 包。
-
