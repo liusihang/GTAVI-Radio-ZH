@@ -38,6 +38,8 @@ Final Act 第 1 集的成片对轴，以及 Drunk Kings #404、#405、The Safe T
 
 转换后的数据库另通过 3 项原音实时识别回放：Final Act 第 1 集 00:50.500、The Safe Trap #022 的 07:45.500，以及 Drunk Kings #403 的艺人名字幕。三项均成功识别正确音轨，字幕内容和时间与繁体 SRT 一致。详见[回放结果](../reports/zh-Hant-playback.json)与[全库验证结果](../reports/zh-Hant-build.json)。
 
+发布文件分别命名为 `GameSub/Radio_library_CHS.sqlite`、`GameSub/Radio_library_CHT.sqlite`。更名后两版数据库的 SHA-256 与此前相同，所有 SRT 字幕文件也逐文件保持一致。现有 Veyra 安装时仍将所选数据库的副本命名为 `library.sqlite`。
+
 ## 复现转换
 
 繁体专名对照保存在 [`data/zh-Hant-terms.json`](../data/zh-Hant-terms.json)，每项带官方文本表及标签哈希出处。转换脚本为 [`tools/build_zh_hant.py`](../tools/build_zh_hant.py)，依赖官方 Python 包 `opencc==1.4.2`：

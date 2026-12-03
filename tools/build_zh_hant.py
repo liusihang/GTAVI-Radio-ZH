@@ -19,9 +19,9 @@ import zipfile
 import opencc
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE_SHA256 = '9dd53043ede864be92b3fd1919cf6b88fd6c733f81830b30f5770a66e631231b'
+SOURCE_SHA256 = '9c6ea4fea8fc10370198754bbae51ec077f444fff3063096e4ddf8ffbcb599c0'
 DATABASE_SHA256 = '05650d33ff8d13cd27b2c7b61df4d596cd90ce9e5a8878d086670e6fb67a070b'
-SRT_SHA256 = '89f168146c3bdb92b48e6d78245c4f6ecd4d5f0a1b41de88acfe2e915a5b4c18'
+SRT_SHA256 = '684efa0b0e92f5932e42d8bf258dbadc506b2b58963db5cf00a85f998e8bbd84'
 VERSION = '2026-12-03-r3'
 
 
@@ -108,10 +108,10 @@ def build(source_zip, srt_zip, output):
     output.mkdir(parents=True, exist_ok=False)
     baseline = output/'source.sqlite'
     folder = output/f'GameSub-字幕文件库-{VERSION}-zh-Hant'
-    path = folder/'GameSub/library.sqlite'
+    path = folder/'GameSub/Radio_library_CHT.sqlite'
     path.parent.mkdir(parents=True)
     with zipfile.ZipFile(source_zip) as z:
-        data = z.read('GameSub/library.sqlite')
+        data = z.read('GameSub/Radio_library_CHS.sqlite')
         baseline.write_bytes(data)
         path.write_bytes(data)
     if sha(baseline) != DATABASE_SHA256:
@@ -219,7 +219,8 @@ def build(source_zip, srt_zip, output):
             writer.writerow([hans,hant,count,' / '.join(r['english']),
                              ' / '.join(s['table_id']+':'+s['label_hash'] for s in r['sources'])])
     digest=sha(path)
-    audit=dict(version=VERSION,language='zh-Hant',source_database_sha256=DATABASE_SHA256,
+    audit=dict(version=VERSION,language='zh-Hant',database_file='GameSub/Radio_library_CHT.sqlite',
+               source_database_sha256=DATABASE_SHA256,
                database_sha256=digest,opencc=lexicon['opencc'],tracks=len(tracks),cues=len(original),
                fingerprint_rows=fp_count,changed_chinese_cues=changed,
                official_name_adjusted_cues=len(details),official_name_rules_used=len(matched),
@@ -229,15 +230,18 @@ def build(source_zip, srt_zip, output):
                            chinese_line_counts_preserved=True,all_chinese_values_read_back=True,
                            all_srt_content_matches_database=True,all_srt_ids_and_timings_preserved=True))
     instructions=(f'GameSub 字幕庫更新 · {VERSION} · 繁體中文\n\n'
+                  '資料庫檔案：GameSub/Radio_library_CHT.sqlite\n'
                   '1. 完全退出 Veyra，備份軟體目錄 GameSub/library.sqlite。\n'
-                  '2. 用本包 GameSub/library.sqlite 替換同名檔案，重新開啟 Veyra。\n'
+                  '2. 將本包 Radio_library_CHT.sqlite 複製到軟體的 GameSub 目錄，並將副本命名為 library.sqlite。\n'
                   '3. 字幕模式選「中文優先」或「雙語」，即顯示繁體中文。\n'
-                  '獨立 GameSub：替換 GameSub.cmd 同級的 library.sqlite。\n'
-                  '繁簡使用同一安裝位置；下載對應語言的資料庫即可切換。\n\n'
-                  f'5,056 條音軌，33,397 條雙語字幕。\nlibrary.sqlite SHA256: {digest}\n')
+                  '獨立 GameSub：可用 --db 直接指定 Radio_library_CHT.sqlite，或將副本命名為 library.sqlite。\n'
+                  '簡體庫為 Radio_library_CHS.sqlite，繁體庫為 Radio_library_CHT.sqlite。\n\n'
+                  f'5,056 條音軌，33,397 條雙語字幕。\nRadio_library_CHT.sqlite SHA256: {digest}\n')
     (folder/'Veyra安装说明.txt').write_text(instructions,encoding='utf-8-sig')
     (folder/'使用说明.md').write_text(
         '# GTAVI-Radio-ZH 繁體中文字幕庫\n\n'
+        '對應的繁體資料庫檔名為 `Radio_library_CHT.sqlite`。Veyra 安裝時將所選資料庫的副本命名為 '
+        '`library.sqlite`；獨立 GameSub 可透過 `--db` 直接指定原檔名。\n\n'
         '本版從已發布的 r3 簡體庫轉換而來。一般文字使用 OpenCC s2tw，'
         '專有名詞按本地官方 data.rpf 的繁體中文資源核對；沒有確切官方對照的名稱沿用既有譯名轉換字形。\n\n'
         '5,056 條識別音軌、33,397 條雙語字幕；原語、字幕編號、時間、音軌資料及音訊指紋均保持一致。'

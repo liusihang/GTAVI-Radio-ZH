@@ -11,12 +11,12 @@
 - 当前版本：[2026-12-03-r3](https://github.com/liusihang/GTAVI-Radio-ZH/releases/tag/2026-12-03-r3)（[获取最新版](https://github.com/liusihang/GTAVI-Radio-ZH/releases/latest)）
 - 还没装播放器的话，先去 [Veyra-RadioSub](https://github.com/liusihang/Veyra-RadioSub) 下载 Windows 便携版
 
-| 版本 | 下载 | 用途 |
-|---|---|---|
-| 简体中文 `zh-Hans` | [数据库 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3.zip) | 安装到 Veyra / GameSub |
-| 繁體中文 `zh-Hant` | [資料庫 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3-zh-Hant.zip) | 安裝到 Veyra / GameSub |
-| 简体中文 SRT | [字幕文件 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3-zh-Hans-SRT.zip) | 逐轨 SRT、35 集整集字幕及索引；转换脚本的简体输入 |
-| 繁體中文 SRT | [字幕檔案 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3-zh-Hant-SRT.zip) | 逐轨 SRT、35 集整集字幕、索引及专名核对明细 |
+| 版本 | 数据库文件名 | 下载 | 用途 |
+|---|---|---|---|
+| 简体中文 `CHS` | `Radio_library_CHS.sqlite` | [数据库 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3.zip) | 安装到 Veyra / GameSub |
+| 繁體中文 `CHT` | `Radio_library_CHT.sqlite` | [資料庫 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3-zh-Hant.zip) | 安裝到 Veyra / GameSub |
+| 简体中文 SRT | — | [字幕文件 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3-zh-Hans-SRT.zip) | 逐轨 SRT、35 集整集字幕及索引；转换脚本的简体输入 |
+| 繁體中文 SRT | — | [字幕檔案 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3-zh-Hant-SRT.zip) | 逐轨 SRT、35 集整集字幕、索引及专名核对明细 |
 
 ## 收录内容
 
@@ -32,11 +32,10 @@
 ## 安装与更新
 
 1. 按需要下载上表中的简体或繁体**数据库 ZIP**，然后解压。
-2. **先完全退出 Veyra**（防止数据库被占用），顺手备份一下原来的 `library.sqlite`，然后把压缩包里的 `GameSub/library.sqlite` 覆盖过去：
-   - Veyra：替换软件目录下的 `GameSub/library.sqlite`
-   - 独立版 GameSub：替换 `GameSub.cmd` 同级目录里的 `library.sqlite`
-3. 重新打开软件，把字幕模式改成「中文优先」或「双语」就行。
+2. **先完全退出 Veyra**，备份软件目录下原有的 `GameSub/library.sqlite`。从压缩包的 `GameSub` 文件夹取出所选数据库：简体为 `Radio_library_CHS.sqlite`，繁体为 `Radio_library_CHT.sqlite`。
+3. 将所选文件复制到软件的 `GameSub` 目录，并将副本命名为 `library.sqlite`。
+4. 重新打开软件，把字幕模式改成「中文优先」或「双语」就行。
 
-两种语言都使用 `library.sqlite` 这个文件名；切换简繁时，退出软件并换入对应版本的数据库即可。
+现有 Veyra 固定读取 `GameSub/library.sqlite`，所以安装时需要给副本改名。发布包中的 CHS、CHT 文件名用于区分两种语言。独立 GameSub 可通过 `--db` 直接指定 `Radio_library_CHS.sqlite` 或 `Radio_library_CHT.sqlite`，也可将副本命名为 `GameSub.cmd` 同级的 `library.sqlite`。
 
 - 玩的过程中如果发现错译、漏翻或者字幕慢半拍，欢迎直接提 Issue。
