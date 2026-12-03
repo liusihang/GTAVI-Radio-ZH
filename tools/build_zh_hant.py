@@ -8,7 +8,6 @@ from collections import Counter, defaultdict
 import csv
 import hashlib
 import importlib.metadata
-import io
 from itertools import zip_longest
 import json
 from pathlib import Path
@@ -21,7 +20,6 @@ import opencc
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_SHA256 = '9c6ea4fea8fc10370198754bbae51ec077f444fff3063096e4ddf8ffbcb599c0'
 DATABASE_SHA256 = '05650d33ff8d13cd27b2c7b61df4d596cd90ce9e5a8878d086670e6fb67a070b'
-SRT_SHA256 = '684efa0b0e92f5932e42d8bf258dbadc506b2b58963db5cf00a85f998e8bbd84'
 VERSION = '2026-12-03-r3'
 
 
@@ -78,14 +76,6 @@ class Converter:
         return ''.join(spans), changes
 
 
-def srt_blocks(text):
-    for block in re.split(r'\n\s*\n', text.lstrip('\ufeff').replace('\r\n','\n').strip()):
-        number, stamp, content = block.split('\n', 2)
-        if not number.isdecimal() or not re.fullmatch(r'\d{2,}:\d{2}:\d{2},\d{3} --> \d{2,}:\d{2}:\d{2},\d{3}',stamp):
-            raise ValueError('Invalid source SRT header')
-        yield number, stamp, content
-
-
 def pack(dest, folder, files):
     with zipfile.ZipFile(dest, 'w', zipfile.ZIP_DEFLATED, compresslevel=4) as z:
         for p in files:
@@ -97,17 +87,15 @@ def pack(dest, folder, files):
                     raise ValueError(f'Archive round-trip mismatch: {p}')
 
 
-def build(source_zip, srt_zip, output):
+def build(source_zip, output):
     lexicon = json.loads((ROOT/'data/zh-Hant-terms.json').read_text())
     if importlib.metadata.version('opencc') != lexicon['opencc']['version']:
         raise ValueError('Use the pinned official opencc package version')
     if sha(source_zip) != SOURCE_SHA256:
         raise ValueError('The input is not the published Simplified Chinese r3 archive')
-    if sha(srt_zip) != SRT_SHA256:
-        raise ValueError('The SRT input is not the released Simplified Chinese r3 archive')
     output.mkdir(parents=True, exist_ok=False)
     baseline = output/'source.sqlite'
-    folder = output/f'GameSub-字幕文件库-{VERSION}-zh-Hant'
+    folder = output/'Radio_library_CHT'
     path = folder/'GameSub/Radio_library_CHT.sqlite'
     path.parent.mkdir(parents=True)
     with zipfile.ZipFile(source_zip) as z:
@@ -126,7 +114,6 @@ def build(source_zip, srt_zip, output):
     for _,n,_,_,src,_,_ in original:
         contexts[n].append(src)
     contexts = {n:english_words('\n'.join(texts)) for n,texts in contexts.items()}
-    content_map = {}
     details = []
     expected_chinese = {}
     matched = Counter()
@@ -139,10 +126,6 @@ def build(source_zip, srt_zip, output):
         if target != zh:
             db.execute('update cue set zh=? where rowid=?',(target,rowid))
             changed += 1
-        before, after = zh+'\n'+src, target+'\n'+src
-        if before in content_map and content_map[before]!=after:
-            raise ValueError('An identical bilingual cue has inconsistent name conversion')
-        content_map[before] = after
         for r in adjustments:
             matched[r['hans'],r['hant']] += 1
         if adjustments:
@@ -177,37 +160,6 @@ def build(source_zip, srt_zip, output):
     old.close()
     print(f'Checked {len(original)} cues and {fp_count} unchanged fingerprints',flush=True)
 
-    srt_count=0
-    srt_digests={}
-    with zipfile.ZipFile(srt_zip) as z:
-        for name in z.namelist():
-            if not name.endswith('.srt'):
-                continue
-            blocks=list(srt_blocks(z.read(name).decode('utf-8-sig')))
-            result=[]
-            for number,stamp,content in blocks:
-                if content not in content_map:
-                    raise ValueError(f'The source SRT is not the released database content: {name}, {number}')
-                result.append(f'{number}\n{stamp}\n{content_map[content]}\n\n')
-            dest=folder/name
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_text(''.join(result),encoding='utf-8')
-            actual=list(srt_blocks(dest.read_text()))
-            if [(n,t) for n,t,_ in actual]!=[(n,t) for n,t,_ in blocks]:
-                raise ValueError(f'SRT timing changed: {name}')
-            srt_digests[name]=sha(dest)
-            srt_count+=1
-        # Preserve the established field names and relative paths for consumers.
-        index=list(csv.DictReader(io.StringIO(z.read('音轨索引.tsv').decode('utf-8-sig')),delimiter='\t'))
-        if len(index)!=len(tracks):
-            raise ValueError('Unexpected track index')
-        for r in index:
-            r['SRT SHA256']=srt_digests[r['SRT 路径']]
-        with (folder/'音轨索引.tsv').open('w',encoding='utf-8-sig',newline='') as f:
-            writer=csv.DictWriter(f,fieldnames=list(index[0]),delimiter='\t')
-            writer.writeheader(); writer.writerows(index)
-        (folder/'双语字幕编号映射.jsonl').write_bytes(z.read('双语字幕编号映射.jsonl'))
-
     with (folder/'專有名詞調整明細.jsonl').open('w',encoding='utf-8') as f:
         for item in details:
             f.write(json.dumps(item,ensure_ascii=False)+'\n')
@@ -224,11 +176,10 @@ def build(source_zip, srt_zip, output):
                database_sha256=digest,opencc=lexicon['opencc'],tracks=len(tracks),cues=len(original),
                fingerprint_rows=fp_count,changed_chinese_cues=changed,
                official_name_adjusted_cues=len(details),official_name_rules_used=len(matched),
-               official_name_adjustments=sum(matched.values()),srt_files=srt_count,
+               official_name_adjustments=sum(matched.values()),
                checks=dict(sqlite_integrity=True,unchanged_tracks_and_metadata=True,
                            unchanged_source_timing_order_speakers=True,identical_fingerprints=True,
-                           chinese_line_counts_preserved=True,all_chinese_values_read_back=True,
-                           all_srt_content_matches_database=True,all_srt_ids_and_timings_preserved=True))
+                           chinese_line_counts_preserved=True,all_chinese_values_read_back=True))
     instructions=(f'GameSub 字幕庫更新 · {VERSION} · 繁體中文\n\n'
                   '資料庫檔案：GameSub/Radio_library_CHT.sqlite\n'
                   '1. 完全退出 Veyra，備份軟體目錄 GameSub/library.sqlite。\n'
@@ -246,17 +197,13 @@ def build(source_zip, srt_zip, output):
         '專有名詞按本地官方 data.rpf 的繁體中文資源核對；沒有確切官方對照的名稱沿用既有譯名轉換字形。\n\n'
         '5,056 條識別音軌、33,397 條雙語字幕；原語、字幕編號、時間、音軌資料及音訊指紋均保持一致。'
         'r3 的 Final Act 第 1 集對軸與其他三集共六處接話切點全部保留。\n\n'
-        'SRT 上方為繁體譯文，下方為原語。目錄及索引欄名沿用簡體版，便於按 audio_id 對照。'
-        '整集回听/ 含 20 集播客及 15 集電台談話的連續字幕。\n\n'
         '專有名詞核對.tsv 列出相較直接字形轉換另行調整的官方譯名，'
         '專有名詞調整明細.jsonl 記錄受影響音軌、時間及前後文字。'
-        '雙語字幕編號映射保留簡體基線的校訂來源；詳見校验.json。\n',encoding='utf-8')
+        '發佈包僅包含資料庫和安裝說明；其餘核對資料保留於本機建置目錄。\n',encoding='utf-8')
     dump(folder/'校验.json',audit)
-    runtime=output/f'GTAVI-Radio-ZH-{VERSION}-zh-Hant.zip'
-    subtitles=output/f'GTAVI-Radio-ZH-{VERSION}-zh-Hant-SRT.zip'
+    runtime=output/'Radio_library_CHT.zip'
     pack(runtime,folder,[path,folder/'Veyra安装说明.txt'])
-    pack(subtitles,folder,sorted(p for p in folder.rglob('*') if p.is_file() and p.suffix!='.sqlite'))
-    audit['archives']=[dict(name=p.name,bytes=p.stat().st_size,sha256=sha(p)) for p in (runtime,subtitles)]
+    audit['archives']=[dict(name=runtime.name,bytes=runtime.stat().st_size,sha256=sha(runtime))]
     dump(output/'build-result.json',audit)
     print(json.dumps(audit,ensure_ascii=False,indent=2),flush=True)
 
@@ -264,7 +211,6 @@ def build(source_zip, srt_zip, output):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-zip',type=Path,required=True)
-    parser.add_argument('--srt-zip',type=Path,required=True)
     parser.add_argument('--output',type=Path,required=True,help='New local output directory')
     args=parser.parse_args()
-    build(args.source_zip,args.srt_zip,args.output)
+    build(args.source_zip,args.output)

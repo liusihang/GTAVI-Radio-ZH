@@ -13,10 +13,10 @@
 
 | 版本 | 数据库文件名 | 下载 | 用途 |
 |---|---|---|---|
-| 简体中文 `CHS` | `Radio_library_CHS.sqlite` | [数据库 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3.zip) | 安装到 Veyra / GameSub |
-| 繁體中文 `CHT` | `Radio_library_CHT.sqlite` | [資料庫 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3-zh-Hant.zip) | 安裝到 Veyra / GameSub |
-| 简体中文 SRT | — | [字幕文件 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3-zh-Hans-SRT.zip) | 逐轨 SRT、35 集整集字幕及索引；转换脚本的简体输入 |
-| 繁體中文 SRT | — | [字幕檔案 ZIP](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/GTAVI-Radio-ZH-2026-12-03-r3-zh-Hant-SRT.zip) | 逐轨 SRT、35 集整集字幕、索引及专名核对明细 |
+| 简体中文 `CHS` | `Radio_library_CHS.sqlite` | [Radio_library_CHS.zip](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/Radio_library_CHS.zip) | 安装到 Veyra / GameSub |
+| 繁體中文 `CHT` | `Radio_library_CHT.sqlite` | [Radio_library_CHT.zip](https://github.com/liusihang/GTAVI-Radio-ZH/releases/download/2026-12-03-r3/Radio_library_CHT.zip) | 安裝到 Veyra / GameSub |
+
+发布包只包含对应数据库和安装说明，SRT 制作文件保留在本地，不随仓库或 Release 同步。
 
 ## 收录内容
 

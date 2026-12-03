@@ -5,7 +5,7 @@
   "tracks": 5056,
   "display_cues": 33397,
   "archive": {
-    "name": "GTAVI-Radio-ZH-2026-12-03-r3.zip",
+    "name": "Radio_library_CHS.zip",
     "bytes": 122345714,
     "sha256": "9c6ea4fea8fc10370198754bbae51ec077f444fff3063096e4ddf8ffbcb599c0"
   },
@@ -16,34 +16,24 @@
   "variants": {
     "zh-Hans": {
       "archive": {
-        "name": "GTAVI-Radio-ZH-2026-12-03-r3.zip",
+        "name": "Radio_library_CHS.zip",
         "bytes": 122345714,
         "sha256": "9c6ea4fea8fc10370198754bbae51ec077f444fff3063096e4ddf8ffbcb599c0"
       },
       "database": {
         "path": "GameSub/Radio_library_CHS.sqlite",
         "sha256": "05650d33ff8d13cd27b2c7b61df4d596cd90ce9e5a8878d086670e6fb67a070b"
-      },
-      "subtitles": {
-        "name": "GTAVI-Radio-ZH-2026-12-03-r3-zh-Hans-SRT.zip",
-        "bytes": 5241738,
-        "sha256": "684efa0b0e92f5932e42d8bf258dbadc506b2b58963db5cf00a85f998e8bbd84"
       }
     },
     "zh-Hant": {
       "archive": {
-        "name": "GTAVI-Radio-ZH-2026-12-03-r3-zh-Hant.zip",
+        "name": "Radio_library_CHT.zip",
         "bytes": 122362111,
         "sha256": "7cf9a827e6393bb2e246a73b1b1592b8e3a6b962ffdaa92d939dab4ef023145d"
       },
       "database": {
         "path": "GameSub/Radio_library_CHT.sqlite",
         "sha256": "5d99d092e88101c316abd87f0f63325f5ca544bf249aa0c5c73cab408948fec6"
-      },
-      "subtitles": {
-        "name": "GTAVI-Radio-ZH-2026-12-03-r3-zh-Hant-SRT.zip",
-        "bytes": 5600762,
-        "sha256": "3995624094b228acf537ece273249411b5dc5a9a32c38cc1db093dedd2d2b2fd"
       },
       "conversion": {
         "package": "opencc",

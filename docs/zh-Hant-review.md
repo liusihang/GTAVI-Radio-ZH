@@ -25,7 +25,7 @@
 
 Pello’s Pet Shop、Shello Crab Restaurant、Al’s Zones Only，以及 Krapea 对应「宜室」，在当前可用官方表中没有查到能确证的繁中商号对照。本版保留用户补听确认的拼写及既有译名，只做必要的字形转换；这些项目未标为官方繁中定名。
 
-完整规则及来源见 [专名对照 JSON](../data/zh-Hant-terms.json)，实际应用汇总见 [专名核对 TSV](../reports/zh-Hant-name-check.tsv)。繁体 SRT 下载包附带逐音轨、逐时间点的 `專有名詞調整明細.jsonl`，可追查每处调整。
+完整规则及来源见 [专名对照 JSON](../data/zh-Hant-terms.json)，实际应用汇总见 [专名核对 TSV](../reports/zh-Hant-name-check.tsv)。逐时间点调整明细及 SRT 制作文件保留在本地，公开发布仅提供数据库包。
 
 本版检查覆盖 5,056 条音轨、33,397 条双语字幕及 5,091 份 SRT（含 35 份整集回听字幕）。逐项确认：
 
@@ -38,7 +38,7 @@ Final Act 第 1 集的成片对轴，以及 Drunk Kings #404、#405、The Safe T
 
 转换后的数据库另通过 3 项原音实时识别回放：Final Act 第 1 集 00:50.500、The Safe Trap #022 的 07:45.500，以及 Drunk Kings #403 的艺人名字幕。三项均成功识别正确音轨，字幕内容和时间与繁体 SRT 一致。详见[回放结果](../reports/zh-Hant-playback.json)与[全库验证结果](../reports/zh-Hant-build.json)。
 
-发布文件分别命名为 `GameSub/Radio_library_CHS.sqlite`、`GameSub/Radio_library_CHT.sqlite`。更名后两版数据库的 SHA-256 与此前相同，所有 SRT 字幕文件也逐文件保持一致。现有 Veyra 安装时仍将所选数据库的副本命名为 `library.sqlite`。
+发布包为 `Radio_library_CHS.zip`、`Radio_library_CHT.zip`，数据库分别命名为 `GameSub/Radio_library_CHS.sqlite`、`GameSub/Radio_library_CHT.sqlite`。更名后两版数据库的 SHA-256 与此前相同。现有 Veyra 安装时仍将所选数据库的副本命名为 `library.sqlite`。
 
 ## 复现转换
 
@@ -46,9 +46,8 @@ Final Act 第 1 集的成片对轴，以及 Drunk Kings #404、#405、The Safe T
 
 ```sh
 uv run --with opencc==1.4.2 python tools/build_zh_hant.py \
-  --source-zip GTAVI-Radio-ZH-2026-12-03-r3.zip \
-  --srt-zip GTAVI-Radio-ZH-2026-12-03-r3-zh-Hans-SRT.zip \
+  --source-zip Radio_library_CHS.zip \
   --output build-zh-Hant
 ```
 
-脚本核对输入 r3 包的 SHA-256，逐条验证原文、字幕时间、音轨元数据及全部指纹，并生成新的数据库和 SRT 包。
+脚本只读取简体数据库包，核对其 SHA-256，逐条验证原文、字幕时间、音轨元数据及全部指纹，输出 `Radio_library_CHT.zip`，不读取或生成 SRT 文件。
