@@ -1,0 +1,109 @@
+{
+  "ok": true,
+  "tested": 3,
+  "cases": [
+    {
+      "case": "Final Act 第一集官方繁中与成片时间",
+      "mode": "bilingual",
+      "audio_id": "audio_1d3cda000_00000000_06af8ae7",
+      "source": "local/sub-library-zh-hant-20261203/build-3/GameSub-字幕文件库-2026-12-03-r3-zh-Hant/双语字幕/01-播客/006 - Final Act · I Was In a Titty Bar/audio_1d3cda000_00000000_06af8ae7.srt",
+      "audio": "local/language/audio/audio_1d3cda000_00000000_06af8ae7.opus",
+      "excerpt_start_seconds": 44.5,
+      "observations": [
+        {
+          "identified": true,
+          "aligned": true,
+          "display": true,
+          "state": "LOCKED",
+          "actual_audio_id": "audio_1d3cda000_00000000_06af8ae7",
+          "reference_seconds": 50.5,
+          "playhead_seconds": 50.49,
+          "error_seconds": -0.01,
+          "matched_hashes": 66,
+          "actual": {
+            "source_text": "The victim's cousin, Wade Hebert, has been arrested for the murders.",
+            "translated_text": "死者的表弟偉德·赫伯特已因這起謀殺案被捕。",
+            "cue_start_seconds": 48.6,
+            "cue_end_seconds": 52.1
+          },
+          "expected": {
+            "source_text": "The victim's cousin, Wade Hebert, has been arrested for the murders.",
+            "translated_text": "死者的表弟偉德·赫伯特已因這起謀殺案被捕。",
+            "cue_start_seconds": 48.6,
+            "cue_end_seconds": 52.1
+          }
+        }
+      ],
+      "ok": true
+    },
+    {
+      "case": "The Safe Trap #022 接话切点",
+      "mode": "bilingual",
+      "audio_id": "audio_1db856000_00000000_160a3551",
+      "source": "local/sub-library-zh-hant-20261203/build-3/GameSub-字幕文件库-2026-12-03-r3-zh-Hant/双语字幕/01-播客/017 - The Safe Trap · Episode #022 - The Alchemist/audio_1db856000_00000000_160a3551.srt",
+      "audio": "local/language/audio/audio_1db856000_00000000_160a3551.opus",
+      "excerpt_start_seconds": 459.5,
+      "observations": [
+        {
+          "identified": true,
+          "aligned": true,
+          "display": true,
+          "state": "LOCKED",
+          "actual_audio_id": "audio_1db856000_00000000_160a3551",
+          "reference_seconds": 465.5,
+          "playhead_seconds": 465.492,
+          "error_seconds": -0.008,
+          "matched_hashes": 56,
+          "actual": {
+            "source_text": "Hey, uh, this is Tom.",
+            "translated_text": "嘿，我是湯姆。",
+            "cue_start_seconds": 465.15,
+            "cue_end_seconds": 467.18
+          },
+          "expected": {
+            "source_text": "Hey, uh, this is Tom.",
+            "translated_text": "嘿，我是湯姆。",
+            "cue_start_seconds": 465.15,
+            "cue_end_seconds": 467.18
+          }
+        }
+      ],
+      "ok": true
+    },
+    {
+      "case": "Drunk Kings #403 官方艺人名",
+      "mode": "bilingual",
+      "audio_id": "audio_1d154d000_00000000_18c39e4a",
+      "source": "local/sub-library-zh-hant-20261203/build-3/GameSub-字幕文件库-2026-12-03-r3-zh-Hant/双语字幕/01-播客/002 - Drunk Kings · Episode #403 - The Real Dimez/audio_1d154d000_00000000_18c39e4a.srt",
+      "audio": "local/language/audio/audio_1d154d000_00000000_18c39e4a.opus",
+      "excerpt_start_seconds": 108.3,
+      "observations": [
+        {
+          "identified": true,
+          "aligned": true,
+          "display": true,
+          "state": "LOCKED",
+          "actual_audio_id": "audio_1d154d000_00000000_18c39e4a",
+          "reference_seconds": 114.3,
+          "playhead_seconds": 114.29,
+          "error_seconds": -0.01,
+          "matched_hashes": 42,
+          "actual": {
+            "source_text": "Well, you know, we were in the studio, um, Roxy and I, and we were just chilling.",
+            "translated_text": "那會兒我和羅克西在錄音室，嗯，就隨便待著。",
+            "cue_start_seconds": 112.1,
+            "cue_end_seconds": 116.5
+          },
+          "expected": {
+            "source_text": "Well, you know, we were in the studio, um, Roxy and I, and we were just chilling.",
+            "translated_text": "那會兒我和羅克西在錄音室，嗯，就隨便待著。",
+            "cue_start_seconds": 112.1,
+            "cue_end_seconds": 116.5
+          }
+        }
+      ],
+      "ok": true
+    }
+  ],
+  "method": "Original Opus replay through the actual fingerprint matcher and bilingual display; Traditional Chinese SRT reference."
+}

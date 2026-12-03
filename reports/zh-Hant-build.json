@@ -1,0 +1,41 @@
+{
+  "version": "2026-12-03-r3",
+  "language": "zh-Hant",
+  "source_database_sha256": "05650d33ff8d13cd27b2c7b61df4d596cd90ce9e5a8878d086670e6fb67a070b",
+  "database_sha256": "5d99d092e88101c316abd87f0f63325f5ca544bf249aa0c5c73cab408948fec6",
+  "opencc": {
+    "package": "opencc",
+    "version": "1.4.2",
+    "config": "s2tw"
+  },
+  "tracks": 5056,
+  "cues": 33397,
+  "fingerprint_rows": 9098220,
+  "changed_chinese_cues": 31219,
+  "official_name_adjusted_cues": 4296,
+  "official_name_rules_used": 241,
+  "official_name_adjustments": 4636,
+  "srt_files": 5091,
+  "checks": {
+    "sqlite_integrity": true,
+    "unchanged_tracks_and_metadata": true,
+    "unchanged_source_timing_order_speakers": true,
+    "identical_fingerprints": true,
+    "chinese_line_counts_preserved": true,
+    "all_chinese_values_read_back": true,
+    "all_srt_content_matches_database": true,
+    "all_srt_ids_and_timings_preserved": true
+  },
+  "archives": [
+    {
+      "name": "GTAVI-Radio-ZH-2026-12-03-r3-zh-Hant.zip",
+      "bytes": 122362040,
+      "sha256": "f0a114058768096a5ba280f51e6b7403bccb18f677dd43ea887730ee7dc106da"
+    },
+    {
+      "name": "GTAVI-Radio-ZH-2026-12-03-r3-zh-Hant-SRT.zip",
+      "bytes": 5600561,
+      "sha256": "edec8759ee0987169fe3dd3f4c6d80733110aebcadc99cf513f751007382102d"
+    }
+  ]
+}

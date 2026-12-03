@@ -1,0 +1,5752 @@
+{
+  "schema": 1,
+  "language": "zh-Hant",
+  "opencc": {
+    "package": "opencc",
+    "version": "1.4.2",
+    "config": "s2tw"
+  },
+  "source": "Local official data.rpf English/Simplified/Traditional tables aligned by label hash",
+  "rules": [
+    {
+      "hans": "Circoloco Records电台",
+      "hant": "CircoLoco Records 電台",
+      "english": [
+        "Circoloco Records Radio"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "63f48468",
+          "english": "Circoloco Records Radio",
+          "hans": "~fo|FontName=$font7~Circoloco Records~fo~电台",
+          "hant": "CircoLoco Records 電台"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "e3d4f136",
+          "english": "Circoloco Records Radio",
+          "hans": "~fo|FontName=$font7~Circoloco Records~fo~电台",
+          "hant": "CircoLoco Records 電台"
+        }
+      ]
+    },
+    {
+      "hans": "拉克斯·阿耳忒弥斯高地",
+      "hant": "麗斯阿提米絲高地",
+      "english": [
+        "Luxx Artemis Heights"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1e6e5884",
+          "english": "Luxx Artemis Heights",
+          "hans": "拉克斯·阿耳忒弥斯高地",
+          "hant": "麗斯阿提米絲高地"
+        }
+      ]
+    },
+    {
+      "hans": "雷奥奈达未来艺术博物馆",
+      "hant": "雷歐奈達未來美術館",
+      "english": [
+        "FLAM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a15bcb1b",
+          "english": "FLAM",
+          "hans": "雷奥奈达未来艺术博物馆",
+          "hant": "雷歐奈達未來美術館"
+        }
+      ]
+    },
+    {
+      "hans": "多米尼克·布里佐拉托",
+      "hant": "多明尼克．布里佐拉托",
+      "english": [
+        "Dominic Brizzolato"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "6f0e8d99",
+          "english": "Dominic Brizzolato",
+          "hans": "多米尼克·布里佐拉托",
+          "hant": "多明尼克．布里佐拉托"
+        }
+      ]
+    },
+    {
+      "hans": "托德·班克罗夫特爵士",
+      "hant": "托德．班克羅夫特爵士",
+      "english": [
+        "Sir Todd Bancroft"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "cf12a36a",
+          "english": "Sir Todd Bancroft",
+          "hans": "托德·班克罗夫特爵士",
+          "hant": "托德．班克羅夫特爵士"
+        }
+      ]
+    },
+    {
+      "hans": "普林西比阿尔维诺V1",
+      "hant": "準則艾維諾 V1",
+      "english": [
+        "Principe Alvino V1"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "37526505",
+          "english": "Principe Alvino V1",
+          "hans": "普林西比阿尔维诺V1",
+          "hant": "準則艾維諾 V1"
+        }
+      ]
+    },
+    {
+      "hans": "多纳泰罗·兰布里尼",
+      "hant": "多納泰羅．藍布里尼",
+      "english": [
+        "Donatello Lambrini"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@197f010",
+          "label_hash": "54d95eeb",
+          "english": "Donatello Lambrini",
+          "hans": "多纳泰罗·兰布里尼",
+          "hant": "多納泰羅．藍布里尼"
+        }
+      ]
+    },
+    {
+      "hans": "葛洛丽亚纳蓝调电台",
+      "hant": "葛羅利安納藍調電台",
+      "english": [
+        "Gloriana Blues Radio"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "683c476c",
+          "english": "Gloriana Blues Radio",
+          "hans": "葛洛丽亚纳蓝调电台",
+          "hant": "葛羅利安納藍調電台"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "bd3ee99f",
+          "english": "Gloriana Blues Radio",
+          "hans": "葛洛丽亚纳蓝调电台",
+          "hant": "葛羅利安納藍調電台"
+        }
+      ]
+    },
+    {
+      "hans": "MTL车辆运送车",
+      "hant": "MTL 運派可",
+      "english": [
+        "MTL Packer"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9b3ef070",
+          "english": "MTL Packer",
+          "hans": "MTL车辆运送车",
+          "hant": "MTL 運派可"
+        }
+      ]
+    },
+    {
+      "hans": "乔吉·麦克勒拉斯",
+      "hant": "喬治．麥克勒拉斯",
+      "english": [
+        "Georgie Macklerath"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "5d04e982",
+          "english": "Georgie Macklerath",
+          "hans": "乔吉·麦克勒拉斯",
+          "hant": "喬治．麥克勒拉斯"
+        }
+      ]
+    },
+    {
+      "hans": "卡米拉·富恩特斯",
+      "hant": "卡蜜拉．芬特斯",
+      "english": [
+        "Camila Fuentes"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "94934b51",
+          "english": "Episode #047 - Camila Fuentes",
+          "hans": "第047集：卡米拉·富恩特斯",
+          "hant": "第 47 集：卡蜜拉．芬特斯"
+        }
+      ]
+    },
+    {
+      "hans": "布伦达·斯托克斯",
+      "hant": "布蘭達．斯托克斯",
+      "english": [
+        "Brenda Strokes"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "fe415bb5",
+          "english": "Brenda Strokes",
+          "hans": "布伦达·斯托克斯",
+          "hant": "布蘭達．斯托克斯"
+        }
+      ]
+    },
+    {
+      "hans": "我在酒吧看咪咪呢",
+      "hant": "我人在奶妹酒吧",
+      "english": [
+        "I Was In a Titty Bar"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "2d329083",
+          "english": "I Was In a Titty Bar",
+          "hans": "我在酒吧看咪咪呢",
+          "hant": "我人在奶妹酒吧"
+        }
+      ]
+    },
+    {
+      "hans": "托德·班克罗夫特",
+      "hant": "托德．班克羅夫特",
+      "english": [
+        "Todd Bancroft"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "75d57a03",
+          "english": "Todd Bancroft",
+          "hans": "托德·班克罗夫特",
+          "hant": "托德．班克羅夫特"
+        }
+      ]
+    },
+    {
+      "hans": "步室 106.6",
+      "hant": "秘室 106.6",
+      "english": [
+        "The Chamber 106.6"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "5869fb39",
+          "english": "The Chamber 106.6",
+          "hans": "步室~fo|FontName=$font7~106.6~fo~",
+          "hant": "秘室 106.6"
+        }
+      ],
+      "note": "同一官方名称的空格写法。"
+    },
+    {
+      "hans": "理查德·巴斯汀秀",
+      "hant": "理查．巴斯蒂安秀",
+      "english": [
+        "The Richard Bastion Show"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "65ef30ee",
+          "english": "The Richard Bastion Show",
+          "hans": "理查德·巴斯汀秀",
+          "hant": "理查．巴斯蒂安秀"
+        }
+      ]
+    },
+    {
+      "hans": "蒂莎沃卡跳蚤市场",
+      "hant": "提沙瓦卡跳蚤市場",
+      "english": [
+        "Tisha-Wocka Flea Market"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "80deea8c",
+          "english": "Tisha-Wocka Flea Market",
+          "hans": "蒂莎沃卡跳蚤市场",
+          "hant": "提沙瓦卡跳蚤市場"
+        }
+      ]
+    },
+    {
+      "hans": "达塔尼昂·皮尔逊",
+      "hant": "達坦楊．皮爾森",
+      "english": [
+        "Dartanyon Pearson"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "13102d4e",
+          "english": "Dartanyon Pearson",
+          "hans": "达塔尼昂·皮尔逊",
+          "hant": "達坦楊．皮爾森"
+        }
+      ]
+    },
+    {
+      "hans": "雷奥奈达州立监狱",
+      "hant": "雷歐奈達州立監獄",
+      "english": [
+        "Leonida State Prison"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9f3676b4",
+          "english": "Leonida State Prison",
+          "hans": "雷奥奈达州立监狱",
+          "hant": "雷歐奈達州立監獄"
+        }
+      ]
+    },
+    {
+      "hans": "雷奥奈达爵士电台",
+      "hant": "雷歐奈達爵士樂電台",
+      "english": [
+        "Leonida Jazz Radio"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0d1d1def",
+          "english": "Leonida Jazz Radio",
+          "hans": "雷奥奈达爵士电台",
+          "hant": "雷歐奈達爵士樂電台"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "bddc59f0",
+          "english": "Leonida Jazz Radio",
+          "hans": "雷奥奈达爵士电台",
+          "hant": "雷歐奈達爵士樂電台"
+        }
+      ]
+    },
+    {
+      "hans": "97号州际公路",
+      "hant": "I-97",
+      "english": [
+        "I-97"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "eeb86544",
+          "english": "I-97",
+          "hans": "97号州际公路",
+          "hant": "I-97"
+        }
+      ]
+    },
+    {
+      "hans": "卡里普索螃蟹屋",
+      "hant": "卡呂普索螃蟹屋",
+      "english": [
+        "Calypso's Crab House"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "00cab041",
+          "english": "Calypso's Crab House",
+          "hans": "卡里普索螃蟹屋",
+          "hant": "卡呂普索螃蟹屋"
+        }
+      ]
+    },
+    {
+      "hans": "嗨土泥地俱乐部",
+      "hant": "冒險佬泥地俱樂部",
+      "english": [
+        "Thrillbilly Mud Club"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1954010",
+          "label_hash": "6dbf82ce",
+          "english": "Thrillbilly Mud Club",
+          "hans": "嗨土泥地俱乐部",
+          "hant": "冒險佬泥地俱樂部"
+        }
+      ]
+    },
+    {
+      "hans": "布雷特·沃格尔",
+      "hant": "布列特．福格爾",
+      "english": [
+        "Bret Vogel"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@198f010",
+          "label_hash": "d5aad9ec",
+          "english": "Bret Vogel",
+          "hans": "布雷特·沃格尔",
+          "hant": "布列特．福格爾"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "175c8286",
+          "english": "Bret Vogel",
+          "hans": "布雷特·沃格尔",
+          "hant": "布列特．福格爾"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "7ecd563f",
+          "english": "Bret Vogel",
+          "hans": "布雷特·沃格尔",
+          "hant": "布列特．福格爾"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "848794d3",
+          "english": "Bret Vogel",
+          "hans": "布雷特·沃格尔",
+          "hant": "布列特．福格爾"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "99ab6f50",
+          "english": "Bret Vogel",
+          "hans": "布雷特·沃格尔",
+          "hant": "布列特．福格爾"
+        }
+      ]
+    },
+    {
+      "hans": "情感 98.3",
+      "hant": "感性 98.3",
+      "english": [
+        "Emotion 98.3"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1187694e",
+          "english": "Emotion 98.3",
+          "hans": "情感~fo|FontName=$font7~98.3~fo~",
+          "hant": "感性 98.3"
+        }
+      ],
+      "note": "同一官方名称的空格写法。"
+    },
+    {
+      "hans": "格里森汽车旅馆",
+      "hant": "格雷森汽車旅館",
+      "english": [
+        "Grayson Motel"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "60bccb4d",
+          "english": "Grayson Motel",
+          "hans": "格里森汽车旅馆",
+          "hant": "格雷森汽車旅館"
+        }
+      ]
+    },
+    {
+      "hans": "步室106.6",
+      "hant": "秘室 106.6",
+      "english": [
+        "The Chamber 106.6"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "5869fb39",
+          "english": "The Chamber 106.6",
+          "hans": "步室~fo|FontName=$font7~106.6~fo~",
+          "hant": "秘室 106.6"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9ee727fd",
+          "english": "The Chamber 106.6",
+          "hans": "步室~fo|FontName=$font7~106.6~fo~",
+          "hant": "秘室 106.6"
+        }
+      ]
+    },
+    {
+      "hans": "特科斯塔度假村",
+      "hant": "特確斯塔靜居地",
+      "english": [
+        "Tequesta Retreat"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a61a9b22",
+          "english": "Tequesta Retreat",
+          "hans": "特科斯塔度假村",
+          "hant": "特確斯塔靜居地"
+        }
+      ]
+    },
+    {
+      "hans": "班克罗夫特爵士",
+      "hant": "班克羅夫特爵士",
+      "english": [
+        "Sir Todd Bancroft"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "cf12a36a",
+          "english": "Sir Todd Bancroft",
+          "hans": "托德·班克罗夫特爵士",
+          "hant": "托德．班克羅夫特爵士"
+        }
+      ],
+      "scope_english": [
+        "Sir Todd Bancroft"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "理查德·巴斯汀",
+      "hant": "理查．巴斯蒂安",
+      "english": [
+        "Richard Bastion"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "65ef30ee",
+          "english": "The Richard Bastion Show",
+          "hans": "理查德·巴斯汀秀",
+          "hant": "理查．巴斯蒂安秀"
+        }
+      ]
+    },
+    {
+      "hans": "理查森狩猎用品",
+      "hant": "理查森狩獵用品店",
+      "english": [
+        "Richardson Hunting Supplies"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "71600328",
+          "english": "Richardson Hunting Supplies",
+          "hans": "理查森狩猎用品",
+          "hant": "理查森狩獵用品店"
+        }
+      ]
+    },
+    {
+      "hans": "科德尔·格兰特",
+      "hant": "科德爾．格蘭特",
+      "english": [
+        "Kordell Grant"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0ce0d434",
+          "english": "Kordell Grant",
+          "hans": "科德尔·格兰特",
+          "hant": "科德爾．格蘭特"
+        }
+      ]
+    },
+    {
+      "hans": "约翰内斯·祖赫",
+      "hant": "約翰尼斯．祖赫",
+      "english": [
+        "Johannes Zuch"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1965010",
+          "label_hash": "54c36a1d",
+          "english": "Johannes Zuch",
+          "hans": "~n~约翰内斯·祖赫",
+          "hant": "~n~約翰尼斯．祖赫"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城真实故事",
+      "hant": "罪惡市真實故事",
+      "english": [
+        "Vice City True Stories"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "94c04baf",
+          "english": "Vice City True Stories",
+          "hans": "罪恶城真实故事",
+          "hant": "罪惡市真實故事"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "f6a40bf9",
+          "english": "Vice City True Stories",
+          "hans": "罪恶城真实故事",
+          "hant": "罪惡市真實故事"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城艺术中心",
+      "hant": "罪惡市藝術中心",
+      "english": [
+        "Vice City Arts Center"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1ea7f2c0",
+          "english": "Vice City Arts Center",
+          "hans": "罪恶城艺术中心",
+          "hant": "罪惡市藝術中心"
+        }
+      ]
+    },
+    {
+      "hans": "边疆探险高尔夫",
+      "hant": "邊境冒險高爾夫",
+      "english": [
+        "Frontier Adventure Golf"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@195a010",
+          "label_hash": "adc2b505",
+          "english": "Frontier Adventure Golf",
+          "hans": "边疆探险高尔夫",
+          "hant": "邊境冒險高爾夫"
+        }
+      ]
+    },
+    {
+      "hans": "雅各布·施奈曼",
+      "hant": "雅各．詩尼曼",
+      "english": [
+        "Jacob Schneeman"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "01a3bf30",
+          "english": "Jacob Schneeman",
+          "hans": "雅各布·施奈曼",
+          "hant": "雅各．詩尼曼"
+        }
+      ]
+    },
+    {
+      "hans": "非洲乐行 FM",
+      "hant": "非洲樂幫 FM",
+      "english": [
+        "AfroBank FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "337d0d6f",
+          "english": "AfroBank FM",
+          "hans": "非洲乐行~fo|FontName=$font7~FM~fo~",
+          "hant": "非洲樂幫 FM"
+        }
+      ],
+      "note": "同一官方名称的空格写法。"
+    },
+    {
+      "hans": "香酥小点熟食店",
+      "hant": "甜包坊熟食店",
+      "english": [
+        "Los Bollos Deli"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "00e30309",
+          "english": "Los Bollos Deli",
+          "hans": "香酥小点熟食店",
+          "hant": "甜包坊熟食店"
+        }
+      ]
+    },
+    {
+      "hans": "马利克·瑞弗斯",
+      "hant": "馬利克．里弗斯",
+      "english": [
+        "Maleek Rivers"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1977010",
+          "label_hash": "f496b841",
+          "english": "Maleek Rivers",
+          "hans": "马利克·瑞弗斯",
+          "hant": "馬利克．里弗斯"
+        },
+        {
+          "table_id": "data.rpf@197f010",
+          "label_hash": "b4047c70",
+          "english": "Maleek Rivers",
+          "hans": "马利克·瑞弗斯",
+          "hant": "馬利克．里弗斯"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9964aa63",
+          "english": "Maleek Rivers",
+          "hans": "马利克·瑞弗斯",
+          "hant": "馬利克．里弗斯"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "eee30d40",
+          "english": "Maleek Rivers",
+          "hans": "马利克·瑞弗斯",
+          "hant": "馬利克．里弗斯"
+        }
+      ]
+    },
+    {
+      "hans": "“滑溜”视界",
+      "hant": "滑溜市",
+      "english": [
+        "LIQUID CITY"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "8e84418d",
+          "english": "LIQUID CITY",
+          "hans": "“滑溜”视界",
+          "hant": "滑溜市"
+        }
+      ]
+    },
+    {
+      "hans": "《暗夜圣光》",
+      "hant": "《暗中微光》",
+      "english": [
+        "Tenebrae Lux"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a1c6399f",
+          "english": "Tenebrae Lux",
+          "hans": "《暗夜圣光》",
+          "hant": "《暗中微光》"
+        }
+      ]
+    },
+    {
+      "hans": "万花筒 FM",
+      "hant": "萬花筒 FM",
+      "english": [
+        "Kaleidoscope FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "74ca12b9",
+          "english": "Kaleidoscope FM",
+          "hans": "万花筒~fo|FontName=$font7~FM~fo~",
+          "hant": "萬花筒 FM"
+        }
+      ],
+      "note": "同一官方名称的空格写法。"
+    },
+    {
+      "hans": "乡村民谣电台",
+      "hant": "窮鄉僻壤電台",
+      "english": [
+        "Back Country Radio"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "d667a814",
+          "english": "Back Country Radio",
+          "hans": "乡村民谣电台",
+          "hant": "窮鄉僻壤電台"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "f2082835",
+          "english": "Back Country Radio",
+          "hans": "乡村民谣电台",
+          "hant": "窮鄉僻壤電台"
+        }
+      ]
+    },
+    {
+      "hans": "交响乐 FM",
+      "hant": "交響之聲 FM",
+      "english": [
+        "Symphony FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "43a002aa",
+          "english": "Symphony FM",
+          "hans": "交响乐~fo|FontName=$font7~FM~fo~",
+          "hant": "交響之聲 FM"
+        }
+      ],
+      "note": "同一官方名称的空格写法。"
+    },
+    {
+      "hans": "伯翰海滩杀手",
+      "hant": "波罕海灘殺手",
+      "english": [
+        "Bohan Beach Killer"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "0673ef22",
+          "english": "Bohan Beach Killer",
+          "hans": "伯翰海滩杀手",
+          "hant": "波罕海灘殺手"
+        }
+      ]
+    },
+    {
+      "hans": "加泰罗尼亚湾",
+      "hant": "加泰蘭灣",
+      "english": [
+        "Catalan Bay"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "71344fac",
+          "english": "Catalan Bay",
+          "hans": "加泰罗尼亚湾",
+          "hant": "加泰蘭灣"
+        }
+      ]
+    },
+    {
+      "hans": "吉米·迪圣塔",
+      "hant": "吉米．迪聖塔",
+      "english": [
+        "Jimmy De Santa"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@197f010",
+          "label_hash": "decc7751",
+          "english": "Jimmy De Santa",
+          "hans": "吉米·迪圣塔",
+          "hant": "吉米．迪聖塔"
+        }
+      ]
+    },
+    {
+      "hans": "哈姆雷特监狱",
+      "hant": "哈姆雷特矯正所",
+      "english": [
+        "Hamlet Correctional"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a287882b",
+          "english": "Hamlet Correctional",
+          "hans": "哈姆雷特监狱",
+          "hant": "哈姆雷特矯正所"
+        }
+      ]
+    },
+    {
+      "hans": "国王饮酒游戏",
+      "hant": "不答就乾杯",
+      "english": [
+        "Drunk Kings"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "0f700af3",
+          "english": "Drunk Kings",
+          "hans": "国王饮酒游戏",
+          "hant": "不答就乾杯"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "54aa8efb",
+          "english": "Drunk Kings",
+          "hans": "国王饮酒游戏",
+          "hant": "不答就乾杯"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "80076134",
+          "english": "Drunk Kings",
+          "hans": "国王饮酒游戏",
+          "hant": "不答就乾杯"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "a4aa3661",
+          "english": "Drunk Kings",
+          "hans": "国王饮酒游戏",
+          "hant": "不答就乾杯"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "d59e91c5",
+          "english": "Drunk Kings",
+          "hans": "国王饮酒游戏",
+          "hant": "不答就乾杯"
+        }
+      ]
+    },
+    {
+      "hans": "埃阿斯健身房",
+      "hant": "阿賈克斯健身房",
+      "english": [
+        "Ajax Gym"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "469f4711",
+          "english": "Ajax Gym",
+          "hans": "埃阿斯健身房",
+          "hant": "阿賈克斯健身房"
+        }
+      ]
+    },
+    {
+      "hans": "塔马罗起泡酒",
+      "hant": "塔瑪羅之霧",
+      "english": [
+        "Tamarro Spritz"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b1f010",
+          "label_hash": "34ae4211",
+          "english": "Tamarro Spritz",
+          "hans": "塔马罗起泡酒",
+          "hant": "塔瑪羅之霧"
+        }
+      ]
+    },
+    {
+      "hans": "多拉多典当行",
+      "hant": "多拉多當鋪",
+      "english": [
+        "Dorado Pawn Shop"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "37e744ca",
+          "english": "Dorado Pawn Shop",
+          "hans": "多拉多典当行",
+          "hant": "多拉多當鋪"
+        }
+      ]
+    },
+    {
+      "hans": "大围栏 FM",
+      "hant": "斯多雅德 FM",
+      "english": [
+        "Stockyard FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "cbecb4f9",
+          "english": "Stockyard FM",
+          "hans": "大围栏~fo|FontName=$font7~FM~fo~",
+          "hant": "斯多雅德 FM"
+        }
+      ],
+      "note": "同一官方名称的空格写法。"
+    },
+    {
+      "hans": "大宝贝 FM",
+      "hant": "甜心 FM",
+      "english": [
+        "Honey FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "bd4f1e73",
+          "english": "Honey FM",
+          "hans": "大宝贝~fo|FontName=$font7~FM~fo~",
+          "hant": "甜心 FM"
+        }
+      ],
+      "note": "同一官方名称的空格写法。"
+    },
+    {
+      "hans": "大洋海滩码头",
+      "hant": "海洋沙灘小碼頭",
+      "english": [
+        "Ocean Beach Marina"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "61a1fe62",
+          "english": "Ocean Beach Marina",
+          "hans": "大洋海滩码头",
+          "hant": "海洋沙灘小碼頭"
+        }
+      ]
+    },
+    {
+      "hans": "妮塔医生问诊",
+      "hant": "妮塔診療室",
+      "english": [
+        "ASK DR. NITA"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "401bffc2",
+          "english": "ASK DR. NITA",
+          "hans": "妮塔医生问诊",
+          "hant": "妮塔診療室"
+        }
+      ]
+    },
+    {
+      "hans": "婀娜多“资”",
+      "hant": "真話不留情",
+      "english": [
+        "SHE GOT ASSETS"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "5fafbe01",
+          "english": "SHE GOT ASSETS",
+          "hans": "婀娜多“资”",
+          "hant": "真話不留情"
+        }
+      ]
+    },
+    {
+      "hans": "安东尼·罗斯",
+      "hant": "安東尼．洛斯",
+      "english": [
+        "Anthony Ross"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "d2eee1b3",
+          "english": "Anthony Ross",
+          "hans": "安东尼·罗斯",
+          "hant": "安東尼．洛斯"
+        }
+      ]
+    },
+    {
+      "hans": "安柏西亚赛道",
+      "hant": "安柏希亞賽道",
+      "english": [
+        "Ambrosia Raceway"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ceb6fbb0",
+          "english": "Ambrosia Raceway",
+          "hans": "安柏西亚赛道",
+          "hant": "安柏希亞賽道"
+        }
+      ]
+    },
+    {
+      "hans": "席桑达·诺芙",
+      "hant": "希斯提．耐",
+      "english": [
+        "Sessanta Nove"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b22010",
+          "label_hash": "65d86c64",
+          "english": "Sessanta Nove",
+          "hans": "席桑达·诺芙",
+          "hant": "希斯提．耐"
+        },
+        {
+          "table_id": "data.rpf@1b45010",
+          "label_hash": "772a31f1",
+          "english": "Sessanta Nove",
+          "hans": "席桑达·诺芙",
+          "hant": "希斯提．耐"
+        }
+      ]
+    },
+    {
+      "hans": "弗兰克华夫饼",
+      "hant": "法蘭克鬆餅",
+      "english": [
+        "Frank's Waffles"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "10a83069",
+          "english": "Frank's Waffles",
+          "hans": "弗兰克华夫饼",
+          "hant": "法蘭克鬆餅"
+        }
+      ]
+    },
+    {
+      "hans": "情感98.3",
+      "hant": "感性 98.3",
+      "english": [
+        "Emotion 98.3"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1187694e",
+          "english": "Emotion 98.3",
+          "hans": "情感~fo|FontName=$font7~98.3~fo~",
+          "hant": "感性 98.3"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "6c585bec",
+          "english": "Emotion 98.3",
+          "hans": "情感~fo|FontName=$font7~98.3~fo~",
+          "hant": "感性 98.3"
+        }
+      ]
+    },
+    {
+      "hans": "撒哈拉体育场",
+      "hant": "撒哈拉體育館",
+      "english": [
+        "Sahara Arena"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "3fb96e1a",
+          "english": "Sahara Arena",
+          "hans": "撒哈拉体育场",
+          "hant": "撒哈拉體育館"
+        }
+      ]
+    },
+    {
+      "hans": "新秀汽车旅馆",
+      "hant": "初星汽車旅館",
+      "english": [
+        "Starlet Motel"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "23f84ffe",
+          "english": "Starlet Motel",
+          "hans": "新秀汽车旅馆",
+          "hant": "初星汽車旅館"
+        }
+      ]
+    },
+    {
+      "hans": "无疆国家银行",
+      "hant": "無界國家銀行",
+      "english": [
+        "Sinfrontera National Bank"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "07d9c8ad",
+          "english": "Sinfrontera National Bank",
+          "hans": "无疆国家银行",
+          "hant": "無界國家銀行"
+        }
+      ]
+    },
+    {
+      "hans": "杀戮情报补给",
+      "hant": "智殺補給",
+      "english": [
+        "Killtelligence Provisions"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "2f14d7d8",
+          "english": "Killtelligence Provisions",
+          "hans": "杀戮情报补给",
+          "hant": "智殺補給"
+        }
+      ]
+    },
+    {
+      "hans": "杰克叔叔酒行",
+      "hant": "傑克大叔酒行",
+      "english": [
+        "Uncle Jack's Liquor"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "e5f8d540",
+          "english": "Uncle Jack's Liquor",
+          "hans": "杰克叔叔酒行",
+          "hant": "傑克大叔酒行"
+        }
+      ]
+    },
+    {
+      "hans": "格罗普莱香槟",
+      "hant": "古羅普雷香檳",
+      "english": [
+        "Gros Poulet Champagne"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b1f010",
+          "label_hash": "1232ab7d",
+          "english": "Gros Poulet Champagne",
+          "hans": "格罗普莱香槟",
+          "hant": "古羅普雷香檳"
+        }
+      ]
+    },
+    {
+      "hans": "百轮炸街改装",
+      "hant": "騎出生天改裝",
+      "english": [
+        "Rideout Customs"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a18dfe8c",
+          "english": "Rideout Customs",
+          "hans": "百轮炸街改装",
+          "hant": "騎出生天改裝"
+        }
+      ]
+    },
+    {
+      "hans": "罗比·斯泰恩",
+      "hant": "羅比．史岱恩",
+      "english": [
+        "Robbie Stine"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "767c2837",
+          "english": "Robbie Stine",
+          "hans": "罗比·斯泰恩",
+          "hant": "羅比．史岱恩"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城 FM",
+      "hant": "罪惡市 FM",
+      "english": [
+        "Vice City FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "41fc48d3",
+          "english": "Vice City FM",
+          "hans": "罪恶城~fo|FontName=$font7~FM~fo~",
+          "hant": "罪惡市 FM"
+        }
+      ],
+      "note": "同一官方名称的空格写法。"
+    },
+    {
+      "hans": "罪恶城市政厅",
+      "hant": "罪惡市市政廳",
+      "english": [
+        "Vice City Hall"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ac0f7407",
+          "english": "Vice City Hall",
+          "hans": "罪恶城市政厅",
+          "hant": "罪惡市市政廳"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城海洋馆",
+      "hant": "罪惡市海洋動物園",
+      "english": [
+        "Vice City Oceanarium"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "5870b3bb",
+          "english": "Vice City Oceanarium",
+          "hans": "罪恶城海洋馆",
+          "hant": "罪惡市海洋動物園"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城海牛队",
+      "hant": "罪惡市海牛隊",
+      "english": [
+        "Vice City Manatees"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "3d4092f7",
+          "english": "Vice City Manatees",
+          "hans": "罪恶城海牛队",
+          "hant": "罪惡市海牛隊"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城篮枭队",
+      "hant": "罪惡市毒梟隊",
+      "english": [
+        "Vice City Narcos"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1ae66970",
+          "english": "Vice City Narcos",
+          "hans": "罪恶城篮枭队",
+          "hant": "罪惡市毒梟隊"
+        }
+      ]
+    },
+    {
+      "hans": "费鲁乔·图齐",
+      "hant": "費魯喬圖奇",
+      "english": [
+        "Ferruccio Tucci"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "cb0eaeea",
+          "english": "Ferruccio Tucci",
+          "hans": "费鲁乔·图齐",
+          "hant": "費魯喬圖奇"
+        }
+      ]
+    },
+    {
+      "hans": "阿尔维诺V1",
+      "hant": "艾維諾 V1",
+      "english": [
+        "Alvino V1"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b29010",
+          "label_hash": "b4b2c12f",
+          "english": "Alvino V1",
+          "hans": "阿尔维诺V1",
+          "hant": "艾維諾 V1"
+        }
+      ]
+    },
+    {
+      "hans": "阿莱雅咖啡厅",
+      "hant": "亞歷杭咖啡廳",
+      "english": [
+        "Aleja's Cafe"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "937a8f65",
+          "english": "Aleja's Cafe",
+          "hans": "阿莱雅咖啡厅",
+          "hant": "亞歷杭咖啡廳"
+        }
+      ]
+    },
+    {
+      "hans": "雷吉·皮尔斯",
+      "hant": "雷吉．皮爾斯",
+      "english": [
+        "Reggie Pierce"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "26380848",
+          "english": "Reggie Pierce",
+          "hans": "雷吉·皮尔斯",
+          "hant": "雷吉．皮爾斯"
+        }
+      ]
+    },
+    {
+      "hans": "雷奥奈达海峡",
+      "hant": "雷歐奈達海峽",
+      "english": [
+        "Leonida Straits"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "93faa737",
+          "english": "Leonida Straits",
+          "hans": "雷奥奈达海峡",
+          "hant": "雷歐奈達海峽"
+        }
+      ]
+    },
+    {
+      "hans": "雷奥奈达海湾",
+      "hant": "雷歐奈達海灣",
+      "english": [
+        "Gulf of Leonida"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0d6a039d",
+          "english": "Gulf of Leonida",
+          "hans": "雷奥奈达海湾",
+          "hant": "雷歐奈達海灣"
+        }
+      ]
+    },
+    {
+      "hans": "非洲乐行FM",
+      "hant": "非洲樂幫 FM",
+      "english": [
+        "AfroBank FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "337d0d6f",
+          "english": "AfroBank FM",
+          "hans": "非洲乐行~fo|FontName=$font7~FM~fo~",
+          "hant": "非洲樂幫 FM"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "f3992334",
+          "english": "AfroBank FM",
+          "hans": "非洲乐行~fo|FontName=$font7~FM~fo~",
+          "hant": "非洲樂幫 FM"
+        }
+      ]
+    },
+    {
+      "hans": "马里布俱乐部",
+      "hant": "馬里布夜總會",
+      "english": [
+        "Malibu Club"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "6a3e84ad",
+          "english": "Malibu Club",
+          "hans": "马里布俱乐部",
+          "hant": "馬里布夜總會"
+        }
+      ]
+    },
+    {
+      "hans": "鸡客提基酒吧",
+      "hant": "小雞提基酒吧",
+      "english": [
+        "Chicky's Tiki Bar"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "cc840dfc",
+          "english": "Chicky's Tiki Bar",
+          "hans": "鸡客提基酒吧",
+          "hant": "小雞提基酒吧"
+        }
+      ]
+    },
+    {
+      "hans": "DJ饼子哥",
+      "hant": "DJ 普雷結",
+      "english": [
+        "DJ Pretzel"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19aa5a0",
+          "label_hash": "4f37bd7c",
+          "english": "DJ Pretzel",
+          "hans": "DJ饼子哥",
+          "hant": "DJ 普雷結"
+        }
+      ]
+    },
+    {
+      "hans": "万花筒FM",
+      "hant": "萬花筒 FM",
+      "english": [
+        "Kaleidoscope FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "74ca12b9",
+          "english": "Kaleidoscope FM",
+          "hans": "万花筒~fo|FontName=$font7~FM~fo~",
+          "hant": "萬花筒 FM"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ef31c3e4",
+          "english": "Kaleidoscope FM",
+          "hans": "万花筒~fo|FontName=$font7~FM~fo~",
+          "hant": "萬花筒 FM"
+        }
+      ]
+    },
+    {
+      "hans": "交响乐FM",
+      "hant": "交響之聲 FM",
+      "english": [
+        "Symphony FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "43a002aa",
+          "english": "Symphony FM",
+          "hans": "交响乐~fo|FontName=$font7~FM~fo~",
+          "hant": "交響之聲 FM"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "52d5c2c4",
+          "english": "Symphony FM",
+          "hans": "交响乐~fo|FontName=$font7~FM~fo~",
+          "hant": "交響之聲 FM"
+        }
+      ]
+    },
+    {
+      "hans": "佩嘉西居所",
+      "hant": "佩嘉西住宅",
+      "english": [
+        "Pegassi Residences"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "59ae283e",
+          "english": "Pegassi Residences",
+          "hans": "佩嘉西居所",
+          "hant": "佩嘉西住宅"
+        }
+      ]
+    },
+    {
+      "hans": "全球 FM",
+      "hant": "放眼世界 FM",
+      "english": [
+        "Worldwide FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9616ee83",
+          "english": "Worldwide FM",
+          "hans": "全球~fo|FontName=$font7~FM~fo~",
+          "hant": "放眼世界 FM"
+        }
+      ],
+      "note": "同一官方名称的空格写法。"
+    },
+    {
+      "hans": "全福体育场",
+      "hant": "全福球場",
+      "english": [
+        "Fleeca Field"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "69e7cc01",
+          "english": "Fleeca Field",
+          "hans": "全福体育场",
+          "hant": "全福球場"
+        }
+      ]
+    },
+    {
+      "hans": "华盛顿海滩",
+      "hant": "華盛頓沙灘",
+      "english": [
+        "Washington Beach"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "8cdbac58",
+          "english": "Washington Beach",
+          "hans": "华盛顿海滩",
+          "hant": "華盛頓沙灘"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a5d9f343",
+          "english": "Washington Beach",
+          "hans": "华盛顿海滩",
+          "hant": "華盛頓沙灘"
+        }
+      ]
+    },
+    {
+      "hans": "嘟嘟鸟崛起",
+      "hant": "渡渡鳥起義",
+      "english": [
+        "Dodos Rising"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "906e8ef7",
+          "english": "Dodos Rising",
+          "hans": "嘟嘟鸟崛起",
+          "hant": "渡渡鳥起義"
+        }
+      ]
+    },
+    {
+      "hans": "大围栏FM",
+      "hant": "斯多雅德 FM",
+      "english": [
+        "Stockyard FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "cbecb4f9",
+          "english": "Stockyard FM",
+          "hans": "大围栏~fo|FontName=$font7~FM~fo~",
+          "hant": "斯多雅德 FM"
+        }
+      ]
+    },
+    {
+      "hans": "大宝贝FM",
+      "hant": "甜心 FM",
+      "english": [
+        "Honey FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "bd4f1e73",
+          "english": "Honey FM",
+          "hans": "大宝贝~fo|FontName=$font7~FM~fo~",
+          "hant": "甜心 FM"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "c342e2e1",
+          "english": "Honey FM",
+          "hans": "大宝贝~fo|FontName=$font7~FM~fo~",
+          "hant": "甜心 FM"
+        }
+      ]
+    },
+    {
+      "hans": "大草原汉堡",
+      "hant": "草原堡",
+      "english": [
+        "Prairie Sandwich"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b1f010",
+          "label_hash": "75207f7a",
+          "english": "Prairie Sandwich",
+          "hans": "大草原汉堡",
+          "hant": "草原堡"
+        }
+      ]
+    },
+    {
+      "hans": "大西洋大街",
+      "hant": "大西洋大街",
+      "english": [
+        "Atlantic Avenue"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9c63cc2b",
+          "english": "Atlantic Avenue",
+          "hans": "大西洋大街",
+          "hant": "大西洋大街"
+        }
+      ]
+    },
+    {
+      "hans": "好麦坞海滩",
+      "hant": "好麥塢沙灘",
+      "english": [
+        "Vinewood Beach"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "3bfc3502",
+          "english": "Vinewood Beach",
+          "hans": "好麦坞海滩",
+          "hant": "好麥塢沙灘"
+        }
+      ]
+    },
+    {
+      "hans": "威泽尔新闻",
+      "hant": "威索新聞",
+      "english": [
+        "Weazel News"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "40e10ece",
+          "english": "Weazel News",
+          "hans": "威泽尔新闻",
+          "hant": "威索新聞"
+        }
+      ]
+    },
+    {
+      "hans": "尊严淡啤酒",
+      "hant": "尊嚴拉格",
+      "english": [
+        "Dignity Lager"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b1f010",
+          "label_hash": "8e2245ef",
+          "english": "Dignity Lager",
+          "hans": "尊严淡啤酒",
+          "hant": "尊嚴拉格"
+        }
+      ],
+      "scope_english": [
+        "Dignity Lager"
+      ]
+    },
+    {
+      "hans": "布恩赛车场",
+      "hant": "布恩賽道",
+      "english": [
+        "Boone Speedway"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "780a6eb1",
+          "english": "Boone Speedway",
+          "hans": "布恩赛车场",
+          "hant": "布恩賽道"
+        }
+      ]
+    },
+    {
+      "hans": "布里佐拉托",
+      "hant": "布里佐拉托",
+      "english": [
+        "Dominic Brizzolato"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "6f0e8d99",
+          "english": "Dominic Brizzolato",
+          "hans": "多米尼克·布里佐拉托",
+          "hant": "多明尼克．布里佐拉托"
+        }
+      ],
+      "scope_english": [
+        "Dominic Brizzolato"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "托马莎奶奶",
+      "hant": "托瑪莎奶奶",
+      "english": [
+        "Abuelita Tomasa"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a7941c89",
+          "english": "Abuelita Tomasa",
+          "hans": "托马莎奶奶",
+          "hant": "托瑪莎奶奶"
+        }
+      ]
+    },
+    {
+      "hans": "操、婚、杀",
+      "hant": "殺手怎麼選",
+      "english": [
+        "Fuck, Marry, Murder"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "16e81252",
+          "english": "Fuck, Marry, Murder",
+          "hans": "操、婚、杀",
+          "hant": "殺手怎麼選"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "4038dfa7",
+          "english": "Fuck, Marry, Murder",
+          "hans": "操、婚、杀",
+          "hant": "殺手怎麼選"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "7255ca7c",
+          "english": "Fuck, Marry, Murder",
+          "hans": "操、婚、杀",
+          "hant": "殺手怎麼選"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "85206c69",
+          "english": "Fuck, Marry, Murder",
+          "hans": "操、婚、杀",
+          "hant": "殺手怎麼選"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "afa2c4f1",
+          "english": "Fuck, Marry, Murder",
+          "hans": "操、婚、杀",
+          "hant": "殺手怎麼選"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "c4bf739a",
+          "english": "Fuck, Marry, Murder",
+          "hans": "操、婚、杀",
+          "hant": "殺手怎麼選"
+        }
+      ]
+    },
+    {
+      "hans": "早到爆快讯",
+      "hant": "早死人速報",
+      "english": [
+        "Early AF"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "25ec5e2d",
+          "english": "Early AF",
+          "hans": "早到爆快讯",
+          "hant": "早死人速報"
+        }
+      ]
+    },
+    {
+      "hans": "沃克斯曼岛",
+      "hant": "瓦克斯曼島",
+      "english": [
+        "Waxman Island"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "234881b8",
+          "english": "Waxman Island",
+          "hans": "沃克斯曼岛",
+          "hant": "瓦克斯曼島"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "32c722de",
+          "english": "Waxman Island",
+          "hans": "沃克斯曼岛",
+          "hant": "瓦克斯曼島"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "8e1bd0d8",
+          "english": "Waxman Island",
+          "hans": "沃克斯曼岛",
+          "hant": "瓦克斯曼島"
+        }
+      ]
+    },
+    {
+      "hans": "沼泽动物园",
+      "hant": "沼地動物公園",
+      "english": [
+        "Marshland Animal Park"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1e7b0221",
+          "english": "Marshland Animal Park",
+          "hans": "沼泽动物园",
+          "hant": "沼地動物公園"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "30e61380",
+          "english": "Marshland Animal Park",
+          "hans": "沼泽动物园",
+          "hant": "沼地動物公園"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "e5800509",
+          "english": "Marshland Animal Park",
+          "hans": "沼泽动物园",
+          "hant": "沼地動物公園"
+        }
+      ]
+    },
+    {
+      "hans": "波拉切罗峡",
+      "hant": "波拉切羅灣峽",
+      "english": [
+        "Borrachero Sound"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "58bb28c1",
+          "english": "Borrachero Sound",
+          "hans": "波拉切罗峡",
+          "hant": "波拉切羅灣峽"
+        }
+      ]
+    },
+    {
+      "hans": "珠滴电子烟",
+      "hant": "滴靂電子菸",
+      "english": [
+        "Driip Vape"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b18010",
+          "label_hash": "dbeca8c0",
+          "english": "Driip Vape",
+          "hans": "珠滴电子烟",
+          "hant": "滴靂電子菸"
+        }
+      ]
+    },
+    {
+      "hans": "班克罗夫特",
+      "hant": "班克羅夫特",
+      "english": [
+        "Todd Bancroft"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "75d57a03",
+          "english": "Todd Bancroft",
+          "hans": "托德·班克罗夫特",
+          "hant": "托德．班克羅夫特"
+        }
+      ],
+      "scope_english": [
+        "Todd Bancroft"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "穆斯帕西河",
+      "hant": "穆斯帕提河",
+      "english": [
+        "Muspachee River"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "3dbea62d",
+          "english": "Muspachee River",
+          "hans": "穆斯帕西河",
+          "hant": "穆斯帕提河"
+        }
+      ]
+    },
+    {
+      "hans": "索普探险地",
+      "hant": "索普冒險世界",
+      "english": [
+        "Thorpe Adventures"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0125d3d9",
+          "english": "Thorpe Adventures",
+          "hans": "索普探险地",
+          "hant": "索普冒險世界"
+        }
+      ]
+    },
+    {
+      "hans": "绝致阿卡尼",
+      "hant": "絕緻茜影",
+      "english": [
+        "Declasse Akane"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "e887c3b6",
+          "english": "Declasse Akane",
+          "hans": "绝致阿卡尼",
+          "hant": "絕緻茜影"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城FM",
+      "hant": "罪惡市 FM",
+      "english": [
+        "Vice City FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "41fc48d3",
+          "english": "Vice City FM",
+          "hans": "罪恶城~fo|FontName=$font7~FM~fo~",
+          "hant": "罪惡市 FM"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "f7aa5da0",
+          "english": "Vice City FM",
+          "hans": "罪恶城~fo|FontName=$font7~FM~fo~",
+          "hant": "罪惡市 FM"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城医院",
+      "hant": "罪惡市醫院",
+      "english": [
+        "Vice City Hospital"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "bcda90ec",
+          "english": "Vice City Hospital",
+          "hans": "罪恶城医院",
+          "hant": "罪惡市醫院"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城港桥",
+      "hant": "罪惡市港口橋",
+      "english": [
+        "Port VC Bridge"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "31f173f0",
+          "english": "Port VC Bridge",
+          "hans": "罪恶城港桥",
+          "hant": "罪惡市港口橋"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶戴尔郡",
+      "hant": "罪惡戴爾郡",
+      "english": [
+        "Vice-Dale County"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "3dfee6ff",
+          "english": "Vice-Dale County",
+          "hans": "罪恶戴尔郡",
+          "hant": "罪惡戴爾郡"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "8c4c8db1",
+          "english": "Vice-Dale County",
+          "hans": "罪恶戴尔郡",
+          "hant": "罪惡戴爾郡"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "d86fcb18",
+          "english": "Vice-Dale County",
+          "hans": "罪恶戴尔郡",
+          "hant": "罪惡戴爾郡"
+        }
+      ]
+    },
+    {
+      "hans": "老飞手皮特",
+      "hant": "飛行員彼特",
+      "english": [
+        "Pilot Pete"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "29708cbc",
+          "english": "Pilot Pete",
+          "hans": "老飞手皮特",
+          "hant": "飛行員彼特"
+        }
+      ]
+    },
+    {
+      "hans": "葛洛丽亚纳",
+      "hant": "葛羅利安納",
+      "english": [
+        "Gloriana"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "d41d18e4",
+          "english": "Gloriana",
+          "hans": "葛洛丽亚纳",
+          "hant": "葛羅利安納"
+        }
+      ]
+    },
+    {
+      "hans": "藏金窟电台",
+      "hant": "避世窟電台",
+      "english": [
+        "The Vault Radio"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@198e580",
+          "label_hash": "841d0eb7",
+          "english": "The Vault Radio",
+          "hans": "藏金窟电台",
+          "hant": "避世窟電台"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0d9287a4",
+          "english": "The Vault Radio",
+          "hans": "藏金窟电台",
+          "hant": "避世窟電台"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "2024acc8",
+          "english": "The Vault Radio",
+          "hans": "藏金窟电台",
+          "hant": "避世窟電台"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "3bdf01ca",
+          "english": "The Vault Radio",
+          "hans": "藏金窟电台",
+          "hant": "避世窟電台"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "65d3b821",
+          "english": "The Vault Radio",
+          "hans": "藏金窟电台",
+          "hant": "避世窟電台"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "914c61b6",
+          "english": "The Vault Radio",
+          "hans": "藏金窟电台",
+          "hant": "避世窟電台"
+        }
+      ]
+    },
+    {
+      "hans": "闪电 FM",
+      "hant": "閃電 FM",
+      "english": [
+        "Flash FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1e7f3949",
+          "english": "Flash FM",
+          "hans": "闪电~fo|FontName=$font7~FM~fo~",
+          "hant": "閃電 FM"
+        }
+      ],
+      "note": "同一官方名称的空格写法。"
+    },
+    {
+      "hans": "雷奥奈达湖",
+      "hant": "雷歐奈達湖",
+      "english": [
+        "Lake Leonida"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "5b450705",
+          "english": "Lake Leonida",
+          "hans": "雷奥奈达湖",
+          "hant": "雷歐奈達湖"
+        }
+      ]
+    },
+    {
+      "hans": "雷奥奈达湾",
+      "hant": "雷歐奈達灣",
+      "english": [
+        "Leonida Bay"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ec508094",
+          "english": "Leonida Bay",
+          "hans": "雷奥奈达湾",
+          "hant": "雷歐奈達灣"
+        }
+      ]
+    },
+    {
+      "hans": "马里亚纳郡",
+      "hant": "馬里亞納郡",
+      "english": [
+        "Mariana County"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "34c7479f",
+          "english": "Mariana County",
+          "hans": "马里亚纳郡",
+          "hant": "馬里亞納郡"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "4143e40f",
+          "english": "Mariana County",
+          "hans": "马里亚纳郡",
+          "hant": "馬里亞納郡"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "f4c2d704",
+          "english": "Mariana County",
+          "hans": "马里亚纳郡",
+          "hant": "馬里亞納郡"
+        }
+      ]
+    },
+    {
+      "hans": "高傲 FM",
+      "hant": "可可提奧 FM",
+      "english": [
+        "Cocoteo FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0d6fd997",
+          "english": "Cocoteo FM",
+          "hans": "高傲~fo|FontName=$font7~FM~fo~",
+          "hant": "可可提奧 FM"
+        }
+      ],
+      "note": "同一官方名称的空格写法。"
+    },
+    {
+      "hans": "鲁莫科斯郡",
+      "hant": "路莫斯郡",
+      "english": [
+        "Lummox County"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "2db94e0c",
+          "english": "Lummox County",
+          "hans": "鲁莫科斯郡",
+          "hant": "路莫斯郡"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "4fb5b74a",
+          "english": "Lummox County",
+          "hans": "鲁莫科斯郡",
+          "hant": "路莫斯郡"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "b3bd1724",
+          "english": "Lummox County",
+          "hans": "鲁莫科斯郡",
+          "hant": "路莫斯郡"
+        }
+      ]
+    },
+    {
+      "hans": "麦克勒拉斯",
+      "hant": "麥克勒拉斯",
+      "english": [
+        "Georgie Macklerath"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "5d04e982",
+          "english": "Georgie Macklerath",
+          "hans": "乔吉·麦克勒拉斯",
+          "hant": "喬治．麥克勒拉斯"
+        }
+      ],
+      "scope_english": [
+        "Georgie Macklerath"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "AI爽窥",
+      "hant": "望尻",
+      "english": [
+        "WAiNK"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "037d2f90",
+          "english": "WAiNK",
+          "hans": "AI爽窥",
+          "hant": "望尻"
+        }
+      ]
+    },
+    {
+      "hans": "伦纳德郡",
+      "hant": "雷奧納郡",
+      "english": [
+        "Leonard County"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "09b5061c",
+          "english": "Leonard County",
+          "hans": "伦纳德郡",
+          "hant": "雷奧納郡"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "7afd4b35",
+          "english": "Leonard County",
+          "hans": "伦纳德郡",
+          "hant": "雷奧納郡"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "e6d13c57",
+          "english": "Leonard County",
+          "hans": "伦纳德郡",
+          "hant": "雷奧納郡"
+        }
+      ]
+    },
+    {
+      "hans": "全球FM",
+      "hant": "放眼世界 FM",
+      "english": [
+        "Worldwide FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9616ee83",
+          "english": "Worldwide FM",
+          "hans": "全球~fo|FontName=$font7~FM~fo~",
+          "hant": "放眼世界 FM"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "acbc6409",
+          "english": "Worldwide FM",
+          "hans": "全球~fo|FontName=$font7~FM~fo~",
+          "hant": "放眼世界 FM"
+        }
+      ]
+    },
+    {
+      "hans": "兰布里尼",
+      "hant": "藍布里尼",
+      "english": [
+        "Donatello Lambrini"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@197f010",
+          "label_hash": "54d95eeb",
+          "english": "Donatello Lambrini",
+          "hans": "多纳泰罗·兰布里尼",
+          "hant": "多納泰羅．藍布里尼"
+        }
+      ],
+      "scope_english": [
+        "Donatello Lambrini"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "军刀涡轮",
+      "hant": "渦輪劍齒虎",
+      "english": [
+        "Sabre Turbo"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9b909c94",
+          "english": "Sabre Turbo",
+          "hans": "军刀涡轮",
+          "hant": "渦輪劍齒虎"
+        }
+      ]
+    },
+    {
+      "hans": "凯登·欧",
+      "hant": "凱登歐",
+      "english": [
+        "Caden O"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "39bfb8d6",
+          "english": "Caden O",
+          "hans": "凯登·欧",
+          "hant": "凱登歐"
+        }
+      ]
+    },
+    {
+      "hans": "勃囊斯克",
+      "hant": "鮑沙克",
+      "english": [
+        "BAWSAQ"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "bfae9b87",
+          "english": "BAWSAQ",
+          "hans": "勃囊斯克",
+          "hant": "鮑沙克"
+        }
+      ]
+    },
+    {
+      "hans": "卡普里峡",
+      "hant": "卡普里灣峽",
+      "english": [
+        "Capri Sound"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9972ac7c",
+          "english": "Capri Sound",
+          "hans": "卡普里峡",
+          "hant": "卡普里灣峽"
+        }
+      ]
+    },
+    {
+      "hans": "卡里普索",
+      "hant": "卡呂普索",
+      "english": [
+        "Calypso"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "c2186e87",
+          "english": "Calypso",
+          "hans": "卡里普索",
+          "hant": "卡呂普索"
+        }
+      ],
+      "scope_english": [
+        "Calypso"
+      ]
+    },
+    {
+      "hans": "咪须警官",
+      "hant": "威斯卡警官",
+      "english": [
+        "Officer Whiskers"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "43cecf42",
+          "english": "Officer Whiskers",
+          "hans": "咪须警官",
+          "hant": "威斯卡警官"
+        }
+      ]
+    },
+    {
+      "hans": "圣马洛湾",
+      "hant": "聖馬洛灣",
+      "english": [
+        "San Malo Bay"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "e76dc1f9",
+          "english": "San Malo Bay",
+          "hans": "圣马洛湾",
+          "hant": "聖馬洛灣"
+        }
+      ]
+    },
+    {
+      "hans": "塞勒丽卡",
+      "hant": "塞勒里卡",
+      "english": [
+        "Cellerica"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "14690ca4",
+          "english": "Cellerica",
+          "hans": "塞勒丽卡",
+          "hant": "塞勒里卡"
+        }
+      ]
+    },
+    {
+      "hans": "多米尼克",
+      "hant": "多明尼克",
+      "english": [
+        "Dominic Brizzolato"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "6f0e8d99",
+          "english": "Dominic Brizzolato",
+          "hans": "多米尼克·布里佐拉托",
+          "hant": "多明尼克．布里佐拉托"
+        }
+      ],
+      "scope_english": [
+        "Dominic Brizzolato"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "多纳泰罗",
+      "hant": "多納泰羅",
+      "english": [
+        "Donatello Lambrini"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@197f010",
+          "label_hash": "54d95eeb",
+          "english": "Donatello Lambrini",
+          "hans": "多纳泰罗·兰布里尼",
+          "hant": "多納泰羅．藍布里尼"
+        }
+      ],
+      "scope_english": [
+        "Donatello Lambrini"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "大洋海滩",
+      "hant": "海洋沙灘",
+      "english": [
+        "Ocean Beach"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "2625203a",
+          "english": "Ocean Beach",
+          "hans": "大洋海滩",
+          "hant": "海洋沙灘"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "32367abd",
+          "english": "Ocean Beach",
+          "hans": "大洋海滩",
+          "hant": "海洋沙灘"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "56b5fe57",
+          "english": "Ocean Beach",
+          "hans": "大洋海滩",
+          "hant": "海洋沙灘"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "affb0292",
+          "english": "Ocean Beach",
+          "hans": "大洋海滩",
+          "hant": "海洋沙灘"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "dbecf60c",
+          "english": "Ocean Beach",
+          "hans": "大洋海滩",
+          "hant": "海洋沙灘"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "e3748dc0",
+          "english": "Ocean Beach",
+          "hans": "大洋海滩",
+          "hant": "海洋沙灘"
+        }
+      ]
+    },
+    {
+      "hans": "大胆爸爸",
+      "hant": "超勇老爹",
+      "english": [
+        "Papa Audacity"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19aa320",
+          "label_hash": "704fd66b",
+          "english": "Papa Audacity",
+          "hans": "大胆爸爸",
+          "hant": "超勇老爹"
+        }
+      ]
+    },
+    {
+      "hans": "大钞城帮",
+      "hant": "錢城幫",
+      "english": [
+        "Cash City",
+        "Cash City Gang"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@197f010",
+          "label_hash": "03494c00",
+          "english": "Cash City",
+          "hans": "大钞城帮",
+          "hant": "錢城幫"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "7bfb9657",
+          "english": "Cash City",
+          "hans": "大钞城帮",
+          "hant": "錢城幫"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "d15703ac",
+          "english": "Cash City",
+          "hans": "大钞城帮",
+          "hant": "錢城幫"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "4323fd9c",
+          "english": "Cash City Gang",
+          "hans": "大钞城帮",
+          "hant": "錢城幫"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "632b814f",
+          "english": "Cash City Gang",
+          "hans": "大钞城帮",
+          "hant": "錢城幫"
+        }
+      ]
+    },
+    {
+      "hans": "大鹅礁岛",
+      "hant": "鵝礁島",
+      "english": [
+        "Goose Key"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "f1808684",
+          "english": "Goose Key",
+          "hans": "大鹅礁岛",
+          "hant": "鵝礁島"
+        }
+      ]
+    },
+    {
+      "hans": "如沙岁月",
+      "hant": "時間之沙",
+      "english": [
+        "Sands of Time"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@195c010",
+          "label_hash": "3d6ecc40",
+          "english": "Sands of Time",
+          "hans": "如沙岁月",
+          "hant": "時間之沙"
+        }
+      ]
+    },
+    {
+      "hans": "威皮速达",
+      "hant": "威皮夕浮",
+      "english": [
+        "Vapid Shifter"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "42910c28",
+          "english": "Vapid Shifter",
+          "hans": "威皮速达",
+          "hant": "威皮夕浮"
+        }
+      ]
+    },
+    {
+      "hans": "孔雀家苑",
+      "hant": "孔雀莊園",
+      "english": [
+        "Peacock Estates"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "09d4250b",
+          "english": "Peacock Estates",
+          "hans": "孔雀家苑",
+          "hant": "孔雀莊園"
+        }
+      ]
+    },
+    {
+      "hans": "安全陷阱",
+      "hant": "末日地堡",
+      "english": [
+        "The Safe Trap"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "0e4dacc7",
+          "english": "The Safe Trap",
+          "hans": "安全陷阱",
+          "hant": "末日地堡"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "702a6f1b",
+          "english": "The Safe Trap",
+          "hans": "安全陷阱",
+          "hant": "末日地堡"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "b6877628",
+          "english": "The Safe Trap",
+          "hans": "安全陷阱",
+          "hant": "末日地堡"
+        }
+      ]
+    },
+    {
+      "hans": "安柏西亚",
+      "hant": "安柏希亞",
+      "english": [
+        "Ambrosia"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1954010",
+          "label_hash": "171af3a0",
+          "english": "Ambrosia",
+          "hans": "安柏西亚",
+          "hant": "安柏希亞"
+        }
+      ]
+    },
+    {
+      "hans": "富恩特斯",
+      "hant": "芬特斯",
+      "english": [
+        "Camila Fuentes"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "94934b51",
+          "english": "Episode #047 - Camila Fuentes",
+          "hans": "第047集：卡米拉·富恩特斯",
+          "hant": "第 47 集：卡蜜拉．芬特斯"
+        }
+      ],
+      "scope_english": [
+        "Camila Fuentes"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "崩溃危机",
+      "hant": "崩潰",
+      "english": [
+        "Meltdown"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "2297271c",
+          "english": "Meltdown",
+          "hans": "崩溃危机",
+          "hant": "崩潰"
+        }
+      ]
+    },
+    {
+      "hans": "常青商场",
+      "hant": "長青商場",
+      "english": [
+        "Evergreen Mall"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "4d30f9f9",
+          "english": "Evergreen Mall",
+          "hans": "常青商场",
+          "hant": "長青商場"
+        }
+      ]
+    },
+    {
+      "hans": "德雷奎恩",
+      "hant": "德瑞冠",
+      "english": [
+        "Dre'Quan"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@197d010",
+          "label_hash": "f6d9b76b",
+          "english": "Dre'Quan",
+          "hans": "德雷奎恩",
+          "hant": "德瑞冠"
+        }
+      ]
+    },
+    {
+      "hans": "德雷珀湾",
+      "hant": "德雷珀灣",
+      "english": [
+        "Draper Bay"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0c31f132",
+          "english": "Draper Bay",
+          "hans": "德雷珀湾",
+          "hant": "德雷珀灣"
+        }
+      ]
+    },
+    {
+      "hans": "快感歌舞",
+      "hant": "歡豔歌舞廳",
+      "english": [
+        "Delights Cabaret"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@195c010",
+          "label_hash": "3a51c335",
+          "english": "Delights Cabaret",
+          "hans": "快感歌舞",
+          "hant": "歡豔歌舞廳"
+        }
+      ]
+    },
+    {
+      "hans": "悠游行者",
+      "hant": "悠遊",
+      "english": [
+        "Gallivanter"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "77689a22",
+          "english": "Gallivanter",
+          "hans": "悠游行者",
+          "hant": "悠遊"
+        }
+      ]
+    },
+    {
+      "hans": "拒冲成员",
+      "hant": "拒沖分子",
+      "english": [
+        "No Flusher"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "33d1ad0e",
+          "english": "No Flusher",
+          "hans": "拒冲成员",
+          "hant": "拒沖分子"
+        }
+      ]
+    },
+    {
+      "hans": "斯托克斯",
+      "hant": "斯托克斯",
+      "english": [
+        "Brenda Strokes"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "fe415bb5",
+          "english": "Brenda Strokes",
+          "hans": "布伦达·斯托克斯",
+          "hant": "布蘭達．斯托克斯"
+        }
+      ],
+      "scope_english": [
+        "Brenda Strokes"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "显化峡谷",
+      "hant": "瑪尼菲斯特峽谷",
+      "english": [
+        "Manifest Canyon"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "196acaab",
+          "english": "Manifest Canyon",
+          "hans": "显化峡谷",
+          "hant": "瑪尼菲斯特峽谷"
+        }
+      ]
+    },
+    {
+      "hans": "晚宁沙地",
+      "hant": "殘沙鎮",
+      "english": [
+        "Waning Sands"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1954010",
+          "label_hash": "6fb5f061",
+          "english": "Waning Sands",
+          "hans": "晚宁沙地",
+          "hant": "殘沙鎮"
+        }
+      ]
+    },
+    {
+      "hans": "普林西比",
+      "hant": "準則",
+      "english": [
+        "Principe"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "f4cd7393",
+          "english": "Principe",
+          "hans": "普林西比",
+          "hant": "準則"
+        }
+      ]
+    },
+    {
+      "hans": "杀戮情报",
+      "hant": "智殺",
+      "english": [
+        "Killtelligence"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "c295f24a",
+          "english": "Killtelligence",
+          "hans": "杀戮情报",
+          "hant": "智殺"
+        }
+      ]
+    },
+    {
+      "hans": "松弛果汁",
+      "hant": "甘汁鮮露",
+      "english": [
+        "Juice Loose"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ce64d77f",
+          "english": "Juice Loose",
+          "hans": "松弛果汁",
+          "hant": "甘汁鮮露"
+        }
+      ]
+    },
+    {
+      "hans": "果农老烈",
+      "hant": "農夫老史",
+      "english": [
+        "Farmer Scrumpy"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19b7280",
+          "label_hash": "35b38e02",
+          "english": "Farmer Scrumpy",
+          "hans": "果农老烈",
+          "hant": "農夫老史"
+        }
+      ]
+    },
+    {
+      "hans": "果汁脑袋",
+      "hant": "頭殼有料",
+      "english": [
+        "Pith Heads"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "e429fd09",
+          "english": "Pith Heads",
+          "hans": "果汁脑袋",
+          "hant": "頭殼有料"
+        }
+      ]
+    },
+    {
+      "hans": "水蝮蛇湖",
+      "hant": "卡藤茂斯湖",
+      "english": [
+        "Cottonmouth Lake"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "07b3d0b8",
+          "english": "Cottonmouth Lake",
+          "hans": "水蝮蛇湖",
+          "hant": "卡藤茂斯湖"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9916029e",
+          "english": "Cottonmouth Lake",
+          "hans": "水蝮蛇湖",
+          "hant": "卡藤茂斯湖"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "b4773f75",
+          "english": "Cottonmouth Lake",
+          "hans": "水蝮蛇湖",
+          "hant": "卡藤茂斯湖"
+        }
+      ]
+    },
+    {
+      "hans": "洞若观火",
+      "hant": "真相大揭秘",
+      "english": [
+        "WKTT"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "6d6992a6",
+          "english": "WKTT",
+          "hans": "洞若观火",
+          "hant": "真相大揭秘"
+        }
+      ]
+    },
+    {
+      "hans": "海滩生活",
+      "hant": "來者必去",
+      "english": [
+        "Life's A Beach"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a3afaf9c",
+          "english": "Life's A Beach",
+          "hans": "海滩生活",
+          "hant": "來者必去"
+        }
+      ]
+    },
+    {
+      "hans": "深渊礁岛",
+      "hant": "艾畢斯摩礁島",
+      "english": [
+        "Abismo Key"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "96cc4481",
+          "english": "Abismo Key",
+          "hans": "深渊礁岛",
+          "hant": "艾畢斯摩礁島"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "eb967610",
+          "english": "Abismo Key",
+          "hans": "深渊礁岛",
+          "hant": "艾畢斯摩礁島"
+        }
+      ]
+    },
+    {
+      "hans": "满潮酒店",
+      "hant": "高潮飯店",
+      "english": [
+        "High Tide Hotel"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "3bb760c3",
+          "english": "High Tide Hotel",
+          "hans": "满潮酒店",
+          "hant": "高潮飯店"
+        }
+      ]
+    },
+    {
+      "hans": "潮鸽公寓",
+      "hant": "新帕洛瑪公寓",
+      "english": [
+        "Neo Paloma Apartments"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "7bce9d11",
+          "english": "Neo Paloma Apartments",
+          "hans": "潮鸽公寓",
+          "hant": "新帕洛瑪公寓"
+        }
+      ]
+    },
+    {
+      "hans": "烂醉莫莉",
+      "hant": "肥美茉莉",
+      "english": [
+        "Sloppy Molly's"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "d00c0c77",
+          "english": "Sloppy Molly's",
+          "hans": "烂醉莫莉",
+          "hant": "肥美茉莉"
+        }
+      ]
+    },
+    {
+      "hans": "热浪电台",
+      "hant": "浪潮電台",
+      "english": [
+        "Radio La Ola"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1e46dd6f",
+          "english": "Radio La Ola",
+          "hans": "热浪电台",
+          "hant": "浪潮電台"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "cbd7787f",
+          "english": "Radio La Ola",
+          "hans": "热浪电台",
+          "hant": "浪潮電台"
+        }
+      ]
+    },
+    {
+      "hans": "特科斯塔",
+      "hant": "特確斯塔",
+      "english": [
+        "Tequesta"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "11332bdf",
+          "english": "Tequesta",
+          "hans": "特科斯塔",
+          "hant": "特確斯塔"
+        }
+      ]
+    },
+    {
+      "hans": "狗屎杂耍",
+      "hant": "狗屎戲法",
+      "english": [
+        "Juggling with Dog Turds"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "397e2a72",
+          "english": "Juggling with Dog Turds",
+          "hans": "狗屎杂耍",
+          "hant": "狗屎戲法"
+        }
+      ]
+    },
+    {
+      "hans": "环球石油",
+      "hant": "全球石油",
+      "english": [
+        "Globe Oil"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "140688c1",
+          "english": "Globe Oil",
+          "hans": "环球石油",
+          "hant": "全球石油"
+        }
+      ]
+    },
+    {
+      "hans": "甘比特湾",
+      "hant": "甘比特灣",
+      "english": [
+        "Gambit Bay"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a8854f4b",
+          "english": "Gambit Bay",
+          "hans": "甘比特湾",
+          "hant": "甘比特灣"
+        }
+      ]
+    },
+    {
+      "hans": "皆您电台",
+      "hant": "隨您電台",
+      "english": [
+        "Radio On-U"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "2d31ab60",
+          "english": "Radio On-U",
+          "hans": "皆您电台",
+          "hant": "隨您電台"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "84569cc2",
+          "english": "Radio On-U",
+          "hans": "皆您电台",
+          "hant": "隨您電台"
+        }
+      ]
+    },
+    {
+      "hans": "福坡汽配",
+      "hant": "FUPO 汽車零件",
+      "english": [
+        "FUPO Auto Parts"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "52487483",
+          "english": "FUPO Auto Parts",
+          "hans": "福坡汽配",
+          "hant": "FUPO 汽車零件"
+        }
+      ]
+    },
+    {
+      "hans": "粉桌酒吧",
+      "hant": "粉紅露台酒吧",
+      "english": [
+        "Pink Deck Bar"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "82dbcd4b",
+          "english": "Pink Deck Bar",
+          "hans": "粉桌酒吧",
+          "hant": "粉紅露台酒吧"
+        }
+      ]
+    },
+    {
+      "hans": "约翰内斯",
+      "hant": "約翰尼斯",
+      "english": [
+        "Johannes Zuch"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1965010",
+          "label_hash": "54c36a1d",
+          "english": "Johannes Zuch",
+          "hans": "~n~约翰内斯·祖赫",
+          "hant": "~n~約翰尼斯．祖赫"
+        }
+      ],
+      "scope_english": [
+        "Johannes Zuch"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "终结之篇",
+      "hant": "終幕",
+      "english": [
+        "Final Act"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "2558aca3",
+          "english": "Final Act",
+          "hans": "终结之篇",
+          "hant": "終幕"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "269c83a3",
+          "english": "Final Act",
+          "hans": "终结之篇",
+          "hant": "終幕"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "ef9b96ae",
+          "english": "Final Act",
+          "hans": "终结之篇",
+          "hant": "終幕"
+        }
+      ]
+    },
+    {
+      "hans": "缤豆咖啡",
+      "hant": "冰的咖啡",
+      "english": [
+        "Bean Machine"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "b1a0fc05",
+          "english": "Bean Machine",
+          "hans": "缤豆咖啡",
+          "hant": "冰的咖啡"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城河",
+      "hant": "罪惡市河",
+      "english": [
+        "Vice City River"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "25e27ec4",
+          "english": "Vice City River",
+          "hans": "罪恶城河",
+          "hant": "罪惡市河"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城港",
+      "hant": "罪惡市港",
+      "english": [
+        "Port Vice City"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "6a0fc78f",
+          "english": "Port Vice City",
+          "hans": "罪恶城港",
+          "hant": "罪惡市港"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "f3cd691f",
+          "english": "Port Vice City",
+          "hans": "罪恶城港",
+          "hant": "罪惡市港"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶海滩",
+      "hant": "罪惡沙灘",
+      "english": [
+        "Vice Beach"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "99cb7e2c",
+          "english": "Vice Beach",
+          "hans": "罪恶海滩",
+          "hant": "罪惡沙灘"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a47d6981",
+          "english": "Vice Beach",
+          "hans": "罪恶海滩",
+          "hant": "罪惡沙灘"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a9537b8b",
+          "english": "Vice Beach",
+          "hans": "罪恶海滩",
+          "hant": "罪惡沙灘"
+        },
+        {
+          "table_id": "data.rpf@1b22010",
+          "label_hash": "70f20297",
+          "english": "Vice Beach",
+          "hans": "罪恶海滩",
+          "hant": "罪惡沙灘"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶膜范",
+      "hant": "罪惡膜鬼",
+      "english": [
+        "Vice Vinyl"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "25e39cf5",
+          "english": "Vice Vinyl",
+          "hans": "罪恶膜范",
+          "hant": "罪惡膜鬼"
+        }
+      ]
+    },
+    {
+      "hans": "美金多姿",
+      "hant": "迪梅茲",
+      "english": [
+        "Dimez"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@197d670",
+          "label_hash": "1e4c72a8",
+          "english": "Dimez",
+          "hans": "美金多姿",
+          "hant": "迪梅茲"
+        },
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "2e9c2f57",
+          "english": "REAL DIMEZ",
+          "hans": "~fo|FontName=$font7~REAL DIMEZ~fo~",
+          "hant": "正港迪梅茲"
+        }
+      ],
+      "note": "Real Dimez 全称使用正港迪梅茲，Dimez 简称使用迪梅茲。",
+      "full_english": "Real Dimez",
+      "full_hant": "正港迪梅茲"
+    },
+    {
+      "hans": "翡翠酒店",
+      "hant": "翡翠飯店",
+      "english": [
+        "The Emerald"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "c152a70a",
+          "english": "The Emerald",
+          "hans": "翡翠酒店",
+          "hant": "翡翠飯店"
+        }
+      ]
+    },
+    {
+      "hans": "联合糖晶",
+      "hant": "聯晶",
+      "english": [
+        "Allied Crystal"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "17124364",
+          "english": "Allied Crystal",
+          "hans": "联合糖晶",
+          "hant": "聯晶"
+        }
+      ]
+    },
+    {
+      "hans": "脏南经典",
+      "hant": "南部嘻哈經典",
+      "english": [
+        "Dirty South Classics"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "5d53a70e",
+          "english": "Dirty South Classics",
+          "hans": "脏南经典",
+          "hant": "南部嘻哈經典"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "cbc02b72",
+          "english": "Dirty South Classics",
+          "hans": "脏南经典",
+          "hant": "南部嘻哈經典"
+        }
+      ]
+    },
+    {
+      "hans": "脏病传播",
+      "hant": "粉蝨瘋傳",
+      "english": [
+        "Cooties"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "b5c5cbea",
+          "english": "Cooties",
+          "hans": "脏病传播",
+          "hant": "粉蝨瘋傳"
+        }
+      ]
+    },
+    {
+      "hans": "致命侵袭",
+      "hant": "致命入侵",
+      "english": [
+        "Fatal Incursion"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "db739aca",
+          "english": "Fatal Incursion",
+          "hans": "致命侵袭",
+          "hant": "致命入侵"
+        }
+      ]
+    },
+    {
+      "hans": "舌尖之技",
+      "hant": "戲法珍饈",
+      "english": [
+        "Cirque de Cuisine"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "219f906b",
+          "english": "Cirque de Cuisine",
+          "hans": "舌尖之技",
+          "hant": "戲法珍饈"
+        }
+      ]
+    },
+    {
+      "hans": "艾迪·洛",
+      "hant": "艾迪．洛",
+      "english": [
+        "Eddie Low"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "b1e2c9e9",
+          "english": "Eddie Low",
+          "hans": "艾迪·洛",
+          "hant": "艾迪．洛"
+        }
+      ]
+    },
+    {
+      "hans": "蓝佩杜萨",
+      "hant": "蘭佩杜薩",
+      "english": [
+        "Lampedusa"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a935fbc2",
+          "english": "Lampedusa",
+          "hans": "蓝佩杜萨",
+          "hant": "蘭佩杜薩"
+        }
+      ]
+    },
+    {
+      "hans": "豪氏乳业",
+      "hant": "豪氏乳品牧場",
+      "english": [
+        "Howe Dairy"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "6adec29f",
+          "english": "Howe Dairy",
+          "hans": "豪氏乳业",
+          "hant": "豪氏乳品牧場"
+        }
+      ]
+    },
+    {
+      "hans": "贝拉克斯",
+      "hant": "貝樂克絲",
+      "english": [
+        "Bae-Luxe"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "de7b7274",
+          "english": "Bae-Luxe",
+          "hans": "贝拉克斯",
+          "hant": "貝樂克絲"
+        }
+      ]
+    },
+    {
+      "hans": "达塔尼昂",
+      "hant": "達坦楊",
+      "english": [
+        "Dartanyon Pearson"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "13102d4e",
+          "english": "Dartanyon Pearson",
+          "hans": "达塔尼昂·皮尔逊",
+          "hant": "達坦楊．皮爾森"
+        }
+      ],
+      "scope_english": [
+        "Dartanyon Pearson"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "道尔顿岛",
+      "hant": "道爾頓島",
+      "english": [
+        "Dalton Island"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@195c010",
+          "label_hash": "d767bbde",
+          "english": "Dalton Island",
+          "hans": "道尔顿岛",
+          "hant": "道爾頓島"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1f384860",
+          "english": "Dalton Island",
+          "hans": "道尔顿岛",
+          "hant": "道爾頓島"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "76a09bae",
+          "english": "Dalton Island",
+          "hans": "道尔顿岛",
+          "hant": "道爾頓島"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "7d76acf4",
+          "english": "Dalton Island",
+          "hans": "道尔顿岛",
+          "hant": "道爾頓島"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "af48437d",
+          "english": "Dalton Island",
+          "hans": "道尔顿岛",
+          "hant": "道爾頓島"
+        }
+      ]
+    },
+    {
+      "hans": "闪电FM",
+      "hant": "閃電 FM",
+      "english": [
+        "Flash FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1e7f3949",
+          "english": "Flash FM",
+          "hans": "闪电~fo|FontName=$font7~FM~fo~",
+          "hant": "閃電 FM"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "89290e4e",
+          "english": "Flash FM",
+          "hans": "闪电~fo|FontName=$font7~FM~fo~",
+          "hant": "閃電 FM"
+        }
+      ]
+    },
+    {
+      "hans": "隆班银行",
+      "hant": "朗邦銀行",
+      "english": [
+        "Lombank"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "8860f135",
+          "english": "Lombank",
+          "hans": "隆班银行",
+          "hant": "朗邦銀行"
+        }
+      ]
+    },
+    {
+      "hans": "雷奥奈达",
+      "hant": "雷歐奈達",
+      "english": [
+        "Leonida"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "f060edf5",
+          "english": "Leonida",
+          "hans": "雷奥奈达",
+          "hant": "雷歐奈達"
+        }
+      ]
+    },
+    {
+      "hans": "非洲乐行",
+      "hant": "非洲樂幫",
+      "english": [
+        "AfroBank"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "337d0d6f",
+          "english": "AfroBank FM",
+          "hans": "非洲乐行~fo|FontName=$font7~FM~fo~",
+          "hant": "非洲樂幫 FM"
+        }
+      ],
+      "scope_english": [
+        "AfroBank"
+      ],
+      "note": "按官方电台全名提取简称；只用于对应电台语境。"
+    },
+    {
+      "hans": "顽驰公寓",
+      "hant": "大業公寓",
+      "english": [
+        "Venture Apartments"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1983010",
+          "label_hash": "625469ff",
+          "english": "Venture Apartments",
+          "hans": "顽驰公寓",
+          "hant": "大業公寓"
+        }
+      ]
+    },
+    {
+      "hans": "飞车兄弟",
+      "hant": "滑機兄弟",
+      "english": [
+        "Scooter Bros"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@199b010",
+          "label_hash": "e1921a0e",
+          "english": "Scooter Bros",
+          "hans": "飞车兄弟",
+          "hant": "滑機兄弟"
+        }
+      ]
+    },
+    {
+      "hans": "马林车行",
+      "hant": "馬林魚車業",
+      "english": [
+        "Marlin Motors"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "74e5eff6",
+          "english": "Marlin Motors",
+          "hans": "马林车行",
+          "hant": "馬林魚車業"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "d2f5373c",
+          "english": "Marlin Motors",
+          "hans": "马林车行",
+          "hant": "馬林魚車業"
+        }
+      ]
+    },
+    {
+      "hans": "高傲FM",
+      "hant": "可可提奧 FM",
+      "english": [
+        "Cocoteo FM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0d6fd997",
+          "english": "Cocoteo FM",
+          "hans": "高傲~fo|FontName=$font7~FM~fo~",
+          "hant": "可可提奧 FM"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a9a65866",
+          "english": "Cocoteo FM",
+          "hans": "高傲~fo|FontName=$font7~FM~fo~",
+          "hant": "可可提奧 FM"
+        }
+      ]
+    },
+    {
+      "hans": "鳄鱼小屋",
+      "hant": "鱷魚屋",
+      "english": [
+        "Gator Shack"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "00be4c69",
+          "english": "Gator Shack",
+          "hans": "鳄鱼小屋",
+          "hant": "鱷魚屋"
+        }
+      ]
+    },
+    {
+      "hans": "V摇滚",
+      "hant": "V-搖滾",
+      "english": [
+        "V-Rock"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "46bff9f2",
+          "english": "V-Rock",
+          "hans": "~fo|FontName=$font7~V~fo~摇滚",
+          "hant": "V-搖滾"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "c93a6878",
+          "english": "V-Rock",
+          "hans": "~fo|FontName=$font7~V~fo~摇滚",
+          "hant": "V-搖滾"
+        }
+      ]
+    },
+    {
+      "hans": "Y酒店",
+      "hant": "Y 飯店",
+      "english": [
+        "Y Hotel"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "7571c5e1",
+          "english": "Y Hotel",
+          "hans": "Y酒店",
+          "hant": "Y 飯店"
+        }
+      ]
+    },
+    {
+      "hans": "九幺九",
+      "hant": "玖壹玖",
+      "english": [
+        "NINE1NINE"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "202ededf",
+          "english": "NINE1NINE",
+          "hans": "九幺九",
+          "hant": "玖壹玖"
+        }
+      ]
+    },
+    {
+      "hans": "傍湾区",
+      "hant": "灣濱",
+      "english": [
+        "Bayside"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ece4ee09",
+          "english": "Bayside",
+          "hans": "傍湾区",
+          "hant": "灣濱"
+        }
+      ]
+    },
+    {
+      "hans": "僵立停",
+      "hant": "喪必斯",
+      "english": [
+        "Zombix"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b18010",
+          "label_hash": "2d06662e",
+          "english": "Zombix",
+          "hans": "僵立停",
+          "hant": "喪必斯"
+        }
+      ]
+    },
+    {
+      "hans": "凯莉郡",
+      "hant": "凱利郡",
+      "english": [
+        "Kelly County"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "55429e06",
+          "english": "Kelly County",
+          "hans": "凯莉郡",
+          "hant": "凱利郡"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "99391236",
+          "english": "Kelly County",
+          "hans": "凯莉郡",
+          "hant": "凱利郡"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ca5fa335",
+          "english": "Kelly County",
+          "hans": "凯莉郡",
+          "hant": "凱利郡"
+        }
+      ]
+    },
+    {
+      "hans": "卡米拉",
+      "hant": "卡蜜拉",
+      "english": [
+        "Camila Fuentes"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "94934b51",
+          "english": "Episode #047 - Camila Fuentes",
+          "hans": "第047集：卡米拉·富恩特斯",
+          "hant": "第 47 集：卡蜜拉．芬特斯"
+        }
+      ],
+      "scope_english": [
+        "Camila Fuentes"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "大围栏",
+      "hant": "斯多雅德",
+      "english": [
+        "Stockyard"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "817ef811",
+          "english": "Stockyard",
+          "hans": "大围栏",
+          "hant": "斯多雅德"
+        }
+      ]
+    },
+    {
+      "hans": "大宝贝",
+      "hant": "甜心",
+      "english": [
+        "Honey"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "bd4f1e73",
+          "english": "Honey FM",
+          "hans": "大宝贝~fo|FontName=$font7~FM~fo~",
+          "hant": "甜心 FM"
+        }
+      ],
+      "scope_english": [
+        "Honey"
+      ],
+      "note": "按官方电台全名提取简称；只用于对应电台语境。"
+    },
+    {
+      "hans": "大松树",
+      "hant": "大派恩",
+      "english": [
+        "Big Pine"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "2ceb6b4f",
+          "english": "Big Pine",
+          "hans": "大松树",
+          "hant": "大派恩"
+        }
+      ]
+    },
+    {
+      "hans": "大胆币",
+      "hant": "勇市幣",
+      "english": [
+        "DacityCoin"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "d53bba1a",
+          "english": "DacityCoin",
+          "hans": "大胆币",
+          "hant": "勇市幣"
+        }
+      ]
+    },
+    {
+      "hans": "大草泽",
+      "hant": "綠茵河區",
+      "english": [
+        "Grass Rivers",
+        "Grassrivers"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "f8664824",
+          "english": "Grassrivers",
+          "hans": "大草泽",
+          "hant": "綠茵河區"
+        }
+      ]
+    },
+    {
+      "hans": "威泽尔",
+      "hant": "威索",
+      "english": [
+        "Weazel"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "63b37718",
+          "english": "Weazel",
+          "hans": "威泽尔",
+          "hant": "威索"
+        }
+      ]
+    },
+    {
+      "hans": "孔雀湾",
+      "hant": "孔雀灣",
+      "english": [
+        "Peacock Bay"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a4ae63a1",
+          "english": "Peacock Bay",
+          "hans": "孔雀湾",
+          "hant": "孔雀灣"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ac4f8e11",
+          "english": "Peacock Bay",
+          "hans": "孔雀湾",
+          "hant": "孔雀灣"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "b22defa5",
+          "english": "Peacock Bay",
+          "hans": "孔雀湾",
+          "hant": "孔雀灣"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "c2fcf989",
+          "english": "Peacock Bay",
+          "hans": "孔雀湾",
+          "hant": "孔雀灣"
+        }
+      ]
+    },
+    {
+      "hans": "安东尼",
+      "hant": "安東尼",
+      "english": [
+        "Anthony Ross"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "d2eee1b3",
+          "english": "Anthony Ross",
+          "hans": "安东尼·罗斯",
+          "hant": "安東尼．洛斯"
+        }
+      ],
+      "scope_english": [
+        "Anthony Ross"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "宝玛速",
+      "hant": "步輪速",
+      "english": [
+        "Boomazoom"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "b16e0de6",
+          "english": "Boomazoom",
+          "hans": "宝玛速",
+          "hant": "步輪速"
+        }
+      ]
+    },
+    {
+      "hans": "岩脊区",
+      "hant": "岩脊",
+      "english": [
+        "Rockridge"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19b36f0",
+          "label_hash": "ee06d542",
+          "english": "Rockridge",
+          "hans": "岩脊区",
+          "hant": "岩脊"
+        }
+      ]
+    },
+    {
+      "hans": "巨视界",
+      "hant": "巨界電視網",
+      "english": [
+        "Megamundo"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "82667188",
+          "english": "Megamundo",
+          "hans": "巨视界",
+          "hant": "巨界電視網"
+        }
+      ]
+    },
+    {
+      "hans": "巴斯汀",
+      "hant": "巴斯蒂安",
+      "english": [
+        "Richard Bastion"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "65ef30ee",
+          "english": "The Richard Bastion Show",
+          "hans": "理查德·巴斯汀秀",
+          "hant": "理查．巴斯蒂安秀"
+        }
+      ],
+      "scope_english": [
+        "Richard Bastion"
+      ],
+      "note": "按官方节目名中的主持人全名提取姓氏。"
+    },
+    {
+      "hans": "布伦达",
+      "hant": "布蘭達",
+      "english": [
+        "Brenda Strokes"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "fe415bb5",
+          "english": "Brenda Strokes",
+          "hans": "布伦达·斯托克斯",
+          "hant": "布蘭達．斯托克斯"
+        }
+      ],
+      "scope_english": [
+        "Brenda Strokes"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "布雷特",
+      "hant": "布列特",
+      "english": [
+        "Bret Vogel"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@198f010",
+          "label_hash": "d5aad9ec",
+          "english": "Bret Vogel",
+          "hans": "布雷特·沃格尔",
+          "hant": "布列特．福格爾"
+        }
+      ],
+      "scope_english": [
+        "Bret Vogel"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "席桑达",
+      "hant": "希斯提",
+      "english": [
+        "Sessanta Nove"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b22010",
+          "label_hash": "65d86c64",
+          "english": "Sessanta Nove",
+          "hans": "席桑达·诺芙",
+          "hant": "希斯提．耐"
+        }
+      ],
+      "scope_english": [
+        "Sessanta Nove"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "斯泰恩",
+      "hant": "史岱恩",
+      "english": [
+        "Robbie Stine"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "767c2837",
+          "english": "Robbie Stine",
+          "hans": "罗比·斯泰恩",
+          "hant": "羅比．史岱恩"
+        }
+      ],
+      "scope_english": [
+        "Robbie Stine"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "施奈曼",
+      "hant": "詩尼曼",
+      "english": [
+        "Jacob Schneeman"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "01a3bf30",
+          "english": "Jacob Schneeman",
+          "hans": "雅各布·施奈曼",
+          "hant": "雅各．詩尼曼"
+        }
+      ],
+      "scope_english": [
+        "Jacob Schneeman"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "格兰特",
+      "hant": "格蘭特",
+      "english": [
+        "Kordell Grant"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0ce0d434",
+          "english": "Kordell Grant",
+          "hans": "科德尔·格兰特",
+          "hant": "科德爾．格蘭特"
+        }
+      ],
+      "scope_english": [
+        "Kordell Grant"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "格里森",
+      "hant": "格雷森",
+      "english": [
+        "Grayson"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0135a8e6",
+          "english": "Grayson",
+          "hans": "格里森",
+          "hant": "格雷森"
+        }
+      ]
+    },
+    {
+      "hans": "水蛙地",
+      "hant": "蛙水",
+      "english": [
+        "Frogswater"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "611c48fe",
+          "english": "Frogswater",
+          "hans": "水蛙地",
+          "hant": "蛙水"
+        }
+      ]
+    },
+    {
+      "hans": "沃格尔",
+      "hant": "福格爾",
+      "english": [
+        "Bret Vogel"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@198f010",
+          "label_hash": "d5aad9ec",
+          "english": "Bret Vogel",
+          "hans": "布雷特·沃格尔",
+          "hant": "布列特．福格爾"
+        }
+      ],
+      "scope_english": [
+        "Bret Vogel"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "沃森湾",
+      "hant": "華森灣",
+      "english": [
+        "Watson Bay"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "17c1698b",
+          "english": "Watson Bay",
+          "hans": "沃森湾",
+          "hant": "華森灣"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "26c1ff34",
+          "english": "Watson Bay",
+          "hans": "沃森湾",
+          "hant": "華森灣"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "39f9d444",
+          "english": "Watson Bay",
+          "hans": "沃森湾",
+          "hant": "華森灣"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "4d10ea8c",
+          "english": "Watson Bay",
+          "hans": "沃森湾",
+          "hant": "華森灣"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "a2d2075c",
+          "english": "Watson Bay",
+          "hans": "沃森湾",
+          "hant": "華森灣"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "cab5885e",
+          "english": "Watson Bay",
+          "hans": "沃森湾",
+          "hant": "華森灣"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "da21c37f",
+          "english": "Watson Bay",
+          "hans": "沃森湾",
+          "hant": "華森灣"
+        }
+      ]
+    },
+    {
+      "hans": "洋声路",
+      "hant": "海聲路",
+      "english": [
+        "Ocean Sound Road"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "761ce237",
+          "english": "Ocean Sound Road",
+          "hans": "洋声路",
+          "hant": "海聲路"
+        }
+      ]
+    },
+    {
+      "hans": "海星岛",
+      "hant": "海星島",
+      "english": [
+        "Starfish Island"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "11bc6333",
+          "english": "Starfish Island",
+          "hans": "海星岛",
+          "hant": "海星島"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "44c0906a",
+          "english": "Starfish Island",
+          "hans": "海星岛",
+          "hant": "海星島"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "e233d476",
+          "english": "Starfish Island",
+          "hans": "海星岛",
+          "hant": "海星島"
+        }
+      ]
+    },
+    {
+      "hans": "满饱珠",
+      "hant": "嘜堡司",
+      "english": [
+        "Marbles"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0095bd79",
+          "english": "Marbles",
+          "hans": "满饱珠",
+          "hant": "嘜堡司"
+        }
+      ],
+      "scope_english": [
+        "Marbles"
+      ]
+    },
+    {
+      "hans": "滴答滴",
+      "hant": "低滴落",
+      "english": [
+        "Drip Drops"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "3404dcfc",
+          "english": "Drip Drops",
+          "hans": "滴答滴",
+          "hant": "低滴落"
+        }
+      ]
+    },
+    {
+      "hans": "爱斯珍",
+      "hant": "冰寶",
+      "english": [
+        "ICEGEM"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ec59b12f",
+          "english": "ICEGEM",
+          "hans": "爱斯珍",
+          "hant": "冰寶"
+        }
+      ]
+    },
+    {
+      "hans": "珠光区",
+      "hant": "戴可區",
+      "english": [
+        "Decor District"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19b3520",
+          "label_hash": "7ecf094e",
+          "english": "Decor District",
+          "hans": "珠光区",
+          "hant": "戴可區"
+        }
+      ]
+    },
+    {
+      "hans": "理查德",
+      "hant": "理查",
+      "english": [
+        "Richard Bastion"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "65ef30ee",
+          "english": "The Richard Bastion Show",
+          "hans": "理查德·巴斯汀秀",
+          "hant": "理查．巴斯蒂安秀"
+        }
+      ],
+      "scope_english": [
+        "Richard Bastion"
+      ],
+      "exclude_english": [
+        "Cliff Richard"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "瑞弗斯",
+      "hant": "里弗斯",
+      "english": [
+        "Maleek Rivers"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1977010",
+          "label_hash": "f496b841",
+          "english": "Maleek Rivers",
+          "hans": "马利克·瑞弗斯",
+          "hant": "馬利克．里弗斯"
+        }
+      ],
+      "scope_english": [
+        "Maleek Rivers"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "皮尔斯",
+      "hant": "皮爾斯",
+      "english": [
+        "Reggie Pierce"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "26380848",
+          "english": "Reggie Pierce",
+          "hans": "雷吉·皮尔斯",
+          "hant": "雷吉．皮爾斯"
+        }
+      ],
+      "scope_english": [
+        "Reggie Pierce"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "皮尔逊",
+      "hant": "皮爾森",
+      "english": [
+        "Dartanyon Pearson"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "13102d4e",
+          "english": "Dartanyon Pearson",
+          "hans": "达塔尼昂·皮尔逊",
+          "hant": "達坦楊．皮爾森"
+        }
+      ],
+      "scope_english": [
+        "Dartanyon Pearson"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "科德尔",
+      "hant": "科德爾",
+      "english": [
+        "Kordell Grant"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0ce0d434",
+          "english": "Kordell Grant",
+          "hans": "科德尔·格兰特",
+          "hant": "科德爾．格蘭特"
+        }
+      ],
+      "scope_english": [
+        "Kordell Grant"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "穿城区",
+      "hant": "跨城區",
+      "english": [
+        "Crosstown"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1086567d",
+          "english": "Crosstown",
+          "hans": "穿城区",
+          "hant": "跨城區"
+        }
+      ]
+    },
+    {
+      "hans": "糖果鱼",
+      "hant": "糖魚",
+      "english": [
+        "Candy Fish"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "dbc7d34d",
+          "english": "Candy Fish",
+          "hans": "糖果鱼",
+          "hant": "糖魚"
+        }
+      ]
+    },
+    {
+      "hans": "罪恶城",
+      "hant": "罪惡市",
+      "english": [
+        "Vice City"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "2c0dfe83",
+          "english": "Vice City",
+          "hans": "罪恶城",
+          "hant": "罪惡市"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "80f94026",
+          "english": "Vice City",
+          "hans": "罪恶城",
+          "hant": "罪惡市"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "af389ca4",
+          "english": "Vice City",
+          "hans": "罪恶城",
+          "hant": "罪惡市"
+        }
+      ]
+    },
+    {
+      "hans": "翠鸟帮",
+      "hant": "獵魚王",
+      "english": [
+        "Kingfishers"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "1ba4c05f",
+          "english": "Kingfishers",
+          "hans": "翠鸟帮",
+          "hant": "獵魚王"
+        }
+      ]
+    },
+    {
+      "hans": "翡翠泉",
+      "hant": "愛瑪洛泉",
+      "english": [
+        "Emerald Springs"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "e791b84c",
+          "english": "Emerald Springs",
+          "hans": "翡翠泉",
+          "hant": "愛瑪洛泉"
+        }
+      ]
+    },
+    {
+      "hans": "脾胃好",
+      "hant": "嗶為食",
+      "english": [
+        "Peewees"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0c5f43c0",
+          "english": "Peewees",
+          "hans": "脾胃好",
+          "hant": "嗶為食"
+        }
+      ],
+      "scope_english": [
+        "Peewees"
+      ]
+    },
+    {
+      "hans": "自由市",
+      "hant": "自由市",
+      "english": [
+        "Liberty City"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b19010",
+          "label_hash": "f39b484a",
+          "english": "Liberty City",
+          "hans": "自由市",
+          "hant": "自由市"
+        },
+        {
+          "table_id": "data.rpf@1b89010",
+          "label_hash": "6c459192",
+          "english": "Liberty City",
+          "hans": "自由市",
+          "hant": "自由市"
+        }
+      ]
+    },
+    {
+      "hans": "藏金窟",
+      "hant": "避世窟",
+      "english": [
+        "The Vault"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0d3078e8",
+          "english": "The Vault",
+          "hans": "藏金窟",
+          "hant": "避世窟"
+        }
+      ],
+      "scope_english": [
+        "The Vault"
+      ]
+    },
+    {
+      "hans": "虾省钱",
+      "hant": "蝦來省",
+      "english": [
+        "Shrimp and Save"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9b54f95a",
+          "english": "Shrimp and Save",
+          "hans": "虾省钱",
+          "hant": "蝦來省"
+        }
+      ]
+    },
+    {
+      "hans": "谢丽尔",
+      "hant": "雪柔",
+      "english": [
+        "Cheryl"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9e49a4af",
+          "english": "Cheryl",
+          "hans": "谢丽尔",
+          "hant": "雪柔"
+        }
+      ]
+    },
+    {
+      "hans": "贝尔镇",
+      "hant": "貝維爾",
+      "english": [
+        "Belville"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "cdca5611",
+          "english": "Belville",
+          "hans": "贝尔镇",
+          "hant": "貝維爾"
+        }
+      ]
+    },
+    {
+      "hans": "超有墨",
+      "hant": "超激刺墨",
+      "english": [
+        "Hyper Ink"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0d0374ef",
+          "english": "Hyper Ink",
+          "hans": "超有墨",
+          "hant": "超激刺墨"
+        }
+      ]
+    },
+    {
+      "hans": "迪圣塔",
+      "hant": "迪聖塔",
+      "english": [
+        "Jimmy De Santa"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@197f010",
+          "label_hash": "decc7751",
+          "english": "Jimmy De Santa",
+          "hans": "吉米·迪圣塔",
+          "hant": "吉米．迪聖塔"
+        }
+      ],
+      "scope_english": [
+        "Jimmy De Santa"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "金塔纳",
+      "hant": "昆塔納",
+      "english": [
+        "Quintana"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19b94f0",
+          "label_hash": "b4b043bd",
+          "english": "Quintana",
+          "hans": "金塔纳",
+          "hant": "昆塔納"
+        }
+      ]
+    },
+    {
+      "hans": "铁砖秀",
+      "hant": "球壇嘴炮秀",
+      "english": [
+        "Hit The Bricks"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "75224c64",
+          "english": "Hit The Bricks",
+          "hans": "铁砖秀",
+          "hant": "球壇嘴炮秀"
+        }
+      ]
+    },
+    {
+      "hans": "阋神星",
+      "hant": "艾里斯",
+      "english": [
+        "Eris"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "882a381b",
+          "english": "Eris",
+          "hans": "阋神星",
+          "hant": "艾里斯"
+        }
+      ]
+    },
+    {
+      "hans": "阿卡尼",
+      "hant": "茜影",
+      "english": [
+        "Akane"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "8777ee43",
+          "english": "Akane",
+          "hans": "阿卡尼",
+          "hant": "茜影"
+        }
+      ]
+    },
+    {
+      "hans": "雅各布",
+      "hant": "雅各",
+      "english": [
+        "Jacob Schneeman"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "01a3bf30",
+          "english": "Jacob Schneeman",
+          "hans": "雅各布·施奈曼",
+          "hant": "雅各．詩尼曼"
+        }
+      ],
+      "scope_english": [
+        "Jacob Schneeman"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "馋西施",
+      "hant": "脆西",
+      "english": [
+        "Chacey's"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "7bb5c731",
+          "english": "Chacey's",
+          "hans": "馋西施",
+          "hant": "脆西"
+        }
+      ]
+    },
+    {
+      "hans": "马利克",
+      "hant": "馬利克",
+      "english": [
+        "Maleek Rivers"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1977010",
+          "label_hash": "f496b841",
+          "english": "Maleek Rivers",
+          "hans": "马利克·瑞弗斯",
+          "hant": "馬利克．里弗斯"
+        }
+      ],
+      "scope_english": [
+        "Maleek Rivers"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "鲸惊奇",
+      "hant": "驚奇鯨魚",
+      "english": [
+        "The Wonder Whale"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "15d07d19",
+          "english": "The Wonder Whale",
+          "hans": "鲸惊奇",
+          "hant": "驚奇鯨魚"
+        }
+      ]
+    },
+    {
+      "hans": "鹈鹕谷",
+      "hant": "佩利肯谷",
+      "english": [
+        "Pelican Valley"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "45f3c01a",
+          "english": "Pelican Valley",
+          "hans": "鹈鹕谷",
+          "hant": "佩利肯谷"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "8fc67534",
+          "english": "Pelican Valley",
+          "hans": "鹈鹕谷",
+          "hant": "佩利肯谷"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "aa666e50",
+          "english": "Pelican Valley",
+          "hans": "鹈鹕谷",
+          "hant": "佩利肯谷"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ac27a790",
+          "english": "Pelican Valley",
+          "hans": "鹈鹕谷",
+          "hant": "佩利肯谷"
+        },
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "b8d2248d",
+          "english": "Pelican Valley",
+          "hans": "鹈鹕谷",
+          "hant": "佩利肯谷"
+        }
+      ]
+    },
+    {
+      "hans": "D调",
+      "hant": "淡霹靂",
+      "english": [
+        "DWNPLY"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@197f010",
+          "label_hash": "1fce86ea",
+          "english": "DWNPLY",
+          "hans": "D调",
+          "hant": "淡霹靂"
+        }
+      ],
+      "scope_english": [
+        "DWNPLY"
+      ]
+    },
+    {
+      "hans": "乔吉",
+      "hant": "喬治",
+      "english": [
+        "Georgie Macklerath"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "5d04e982",
+          "english": "Georgie Macklerath",
+          "hans": "乔吉·麦克勒拉斯",
+          "hant": "喬治．麥克勒拉斯"
+        }
+      ],
+      "scope_english": [
+        "Georgie Macklerath"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "吉米",
+      "hant": "吉米",
+      "english": [
+        "Jimmy De Santa"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@197f010",
+          "label_hash": "decc7751",
+          "english": "Jimmy De Santa",
+          "hans": "吉米·迪圣塔",
+          "hant": "吉米．迪聖塔"
+        }
+      ],
+      "scope_english": [
+        "Jimmy De Santa"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "嗨土",
+      "hant": "冒險佬",
+      "english": [
+        "Thrillbilly"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b45010",
+          "label_hash": "83cb5017",
+          "english": "Thrillbilly",
+          "hans": "嗨土",
+          "hant": "冒險佬"
+        }
+      ]
+    },
+    {
+      "hans": "威皮",
+      "hant": "威皮",
+      "english": [
+        "Vapid",
+        "Vapids",
+        "Vappids"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "d425fe2c",
+          "english": "Vapid",
+          "hans": "威皮",
+          "hant": "威皮"
+        }
+      ]
+    },
+    {
+      "hans": "巨宝",
+      "hant": "金霸",
+      "english": [
+        "Jumbo"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "80b2404b",
+          "english": "Jumbo",
+          "hans": "巨宝",
+          "hant": "金霸"
+        }
+      ],
+      "scope_english": [
+        "Jumbo"
+      ]
+    },
+    {
+      "hans": "彼岸",
+      "hant": "彼岸",
+      "english": [
+        "EL OTRO LADO"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "43269a37",
+          "english": "EL OTRO LADO",
+          "hans": "彼岸",
+          "hant": "彼岸"
+        }
+      ]
+    },
+    {
+      "hans": "托德",
+      "hant": "托德",
+      "english": [
+        "Sir Todd Bancroft"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "cf12a36a",
+          "english": "Sir Todd Bancroft",
+          "hans": "托德·班克罗夫特爵士",
+          "hant": "托德．班克羅夫特爵士"
+        }
+      ],
+      "scope_english": [
+        "Sir Todd Bancroft"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "探洞",
+      "hant": "癖眼網",
+      "english": [
+        "Peekhole"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "82ae8d7c",
+          "english": "Peekhole",
+          "hans": "探洞",
+          "hant": "癖眼網"
+        }
+      ]
+    },
+    {
+      "hans": "撩你",
+      "hant": "蜂速配",
+      "english": [
+        "Pester"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ee81ad9f",
+          "english": "Pester",
+          "hans": "撩你",
+          "hant": "蜂速配"
+        }
+      ],
+      "scope_english": [
+        "Pester"
+      ]
+    },
+    {
+      "hans": "无疆",
+      "hant": "無界",
+      "english": [
+        "Sinfrontera"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "f179bf6d",
+          "english": "Sinfrontera",
+          "hans": "无疆",
+          "hant": "無界"
+        }
+      ]
+    },
+    {
+      "hans": "普曲",
+      "hant": "阿狗",
+      "english": [
+        "Pooch"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0a19f121",
+          "english": "Pooch",
+          "hans": "普曲",
+          "hant": "阿狗"
+        }
+      ]
+    },
+    {
+      "hans": "柔茜",
+      "hant": "羅克西",
+      "english": [
+        "Roxy"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "aa3aeb49",
+          "english": "Roxy",
+          "hans": "柔茜",
+          "hant": "羅克西"
+        }
+      ]
+    },
+    {
+      "hans": "步室",
+      "hant": "秘室",
+      "english": [
+        "Chamber"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "5869fb39",
+          "english": "The Chamber 106.6",
+          "hans": "步室~fo|FontName=$font7~106.6~fo~",
+          "hant": "秘室 106.6"
+        }
+      ],
+      "scope_english": [
+        "Chamber"
+      ],
+      "note": "按官方电台全名提取简称；只用于对应电台语境。"
+    },
+    {
+      "hans": "祖赫",
+      "hant": "祖赫",
+      "english": [
+        "Johannes Zuch"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1965010",
+          "label_hash": "54c36a1d",
+          "english": "Johannes Zuch",
+          "hans": "~n~约翰内斯·祖赫",
+          "hant": "~n~約翰尼斯．祖赫"
+        }
+      ],
+      "scope_english": [
+        "Johannes Zuch"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "篮枭",
+      "hant": "毒梟隊",
+      "english": [
+        "Narcos"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b22010",
+          "label_hash": "bb23de11",
+          "english": "Narcos",
+          "hans": "篮枭",
+          "hant": "毒梟隊"
+        }
+      ],
+      "scope_english": [
+        "Narcos"
+      ]
+    },
+    {
+      "hans": "绝致",
+      "hant": "絕緻",
+      "english": [
+        "Declasse"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "3a68e9dc",
+          "english": "Declasse",
+          "hans": "绝致",
+          "hant": "絕緻"
+        }
+      ]
+    },
+    {
+      "hans": "罗斯",
+      "hant": "洛斯",
+      "english": [
+        "Anthony Ross"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "d2eee1b3",
+          "english": "Anthony Ross",
+          "hans": "安东尼·罗斯",
+          "hant": "安東尼．洛斯"
+        }
+      ],
+      "scope_english": [
+        "Anthony Ross"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "罗比",
+      "hant": "羅比",
+      "english": [
+        "Robbie Stine"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "767c2837",
+          "english": "Robbie Stine",
+          "hans": "罗比·斯泰恩",
+          "hant": "羅比．史岱恩"
+        }
+      ],
+      "scope_english": [
+        "Robbie Stine"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "脏南",
+      "hant": "南部嘻哈",
+      "english": [
+        "Dirty South"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "5d53a70e",
+          "english": "Dirty South Classics",
+          "hans": "脏南经典",
+          "hant": "南部嘻哈經典"
+        }
+      ],
+      "scope_english": [
+        "Dirty South"
+      ],
+      "note": "按官方电台全名提取简称；只用于对应电台语境。"
+    },
+    {
+      "hans": "艾迪",
+      "hant": "艾迪",
+      "english": [
+        "Eddie Low"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1c1c010",
+          "label_hash": "b1e2c9e9",
+          "english": "Eddie Low",
+          "hans": "艾迪·洛",
+          "hant": "艾迪．洛"
+        }
+      ],
+      "scope_english": [
+        "Eddie Low"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "诺芙",
+      "hant": "耐",
+      "english": [
+        "Sessanta Nove"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@1b22010",
+          "label_hash": "65d86c64",
+          "english": "Sessanta Nove",
+          "hans": "席桑达·诺芙",
+          "hant": "希斯提．耐"
+        }
+      ],
+      "scope_english": [
+        "Sessanta Nove"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "速达",
+      "hant": "夕浮",
+      "english": [
+        "Shifter"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "ae679517",
+          "english": "Shifter",
+          "hans": "速达",
+          "hant": "夕浮"
+        }
+      ],
+      "scope_english": [
+        "Shifter"
+      ]
+    },
+    {
+      "hans": "铜臭",
+      "hant": "微醺",
+      "english": [
+        "Effluvia"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "45d2330e",
+          "english": "Effluvia",
+          "hans": "铜臭",
+          "hant": "微醺"
+        }
+      ],
+      "scope_english": [
+        "Effluvia"
+      ]
+    },
+    {
+      "hans": "雷吉",
+      "hant": "雷吉",
+      "english": [
+        "Reggie Pierce"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "26380848",
+          "english": "Reggie Pierce",
+          "hans": "雷吉·皮尔斯",
+          "hant": "雷吉．皮爾斯"
+        }
+      ],
+      "scope_english": [
+        "Reggie Pierce"
+      ],
+      "note": "按官方全名拆出简称；仅在该录音确认对应人物时使用。"
+    },
+    {
+      "hans": "韦德",
+      "hant": "偉德",
+      "english": [
+        "Wade"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "9cdcfae3",
+          "english": "Wade",
+          "hans": "韦德",
+          "hant": "偉德"
+        }
+      ]
+    },
+    {
+      "hans": "高傲",
+      "hant": "可可提奧",
+      "english": [
+        "Cocoteo"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "0d6fd997",
+          "english": "Cocoteo FM",
+          "hans": "高傲~fo|FontName=$font7~FM~fo~",
+          "hant": "可可提奧 FM"
+        }
+      ],
+      "scope_english": [
+        "Cocoteo",
+        "Cocoteando"
+      ],
+      "note": "按官方电台全名提取简称；只用于对应电台语境。「够高傲」游戏中的形容词双关保留原义。",
+      "exclude_zh_prefix": [
+        "够",
+        "夠"
+      ]
+    },
+    {
+      "hans": "麦克",
+      "hant": "麥可",
+      "english": [
+        "Michael"
+      ],
+      "sources": [
+        {
+          "table_id": "data.rpf@19be010",
+          "label_hash": "2b9cc6b4",
+          "english": "Michael",
+          "hans": "麦克",
+          "hant": "麥可"
+        }
+      ],
+      "scope_english": [
+        "Michael"
+      ],
+      "cue_scope": true,
+      "exclude_zh_suffix": [
+        "风",
+        "風",
+        "勒"
+      ]
+    }
+  ]
+}
